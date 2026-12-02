@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large data file (>100MB, exceeds GitHub limit)
+data/food_inspections.csv

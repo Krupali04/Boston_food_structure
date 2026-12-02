@@ -1,0 +1,460 @@
+restaurant_name,offer_type,item,value,conditions,valid_until,is_chain_deal,lat,lon,post_link
+A + B Burgers,FREE_ITEM,kid's meal,free kid's meal,"Every Saturday from 11:30 am to 3:00 pm, dine in only, with the purchase of an adult entree or burger, not valid with other promotions, not valid on December 12th",2026-12-12,false,42.3444491884103,-71.1028702837008,null
+ABE & LOUIE'S,FREE_ITEM,bonus card,$100 bonus card,purchase $400 in gift cards,2026-12-31,false,42.3492219960572,-71.0815801390581,https://www.instagram.com/p/DgXlVRAjfhy/
+All'Antico Vinaio,BUNDLE,"aperitivo combo (spritz, half a schiacciatina, taralli & olives)",$20,null,2026-12-16,false,42.3506540007236,-71.076368000283,https://www.instagram.com/reel/Dga3m_XSPv8/
+All'Antico Vinaio,HAPPY_HOUR,spritz,$10,null,2026-12-16,false,42.3506540007236,-71.076368000283,https://www.instagram.com/reel/Dga3m_XSPv8/
+Amelia's Cluck & Smash,HAPPY_HOUR,c & s cheeseburger sliders,$7.95,After 2 pm,2026-12-08,false,42.3411960126799,-71.0876597993394,https://www.instagram.com/reel/DgFw-FlT8R_/
+Amelia's Cluck & Smash,HAPPY_HOUR,chili cheese tacos,$6.95,After 2 pm,2026-12-08,false,42.3411960126799,-71.0876597993394,https://www.instagram.com/reel/DgFw-FlT8R_/
+Amelia's Cluck & Smash,HAPPY_HOUR,crispy hot honey chicken sliders,$7.95,After 2 pm,2026-12-08,false,42.3411960126799,-71.0876597993394,https://www.instagram.com/reel/DgFw-FlT8R_/
+Amelia's Cluck & Smash,HAPPY_HOUR,queso & rajas quesadillas,$6.95,After 2 pm,2026-12-08,false,42.3411960126799,-71.0876597993394,https://www.instagram.com/reel/DgFw-FlT8R_/
+Anna's Taqueria,BUNDLE,3 tacos,$12,Enter Phone or Email at Checkout,2026-12-16,true,42.3389666119762,-71.1077203061123,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,FREE_ITEM,anna's tote,null,"for first 100 guests with a purchase, Enter Phone or Email at Checkout",2026-12-16,true,42.3389666119762,-71.1077203061123,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,FREE_ITEM,guac & chips,null,"with any Quesadilla, Enter Phone or Email at Checkout",2026-12-16,true,42.3389666119762,-71.1077203061123,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,FREE_ITEM,regular burrito,null,"when you buy one, Enter Phone or Email at Checkout, Free regular burrito for the first 50 members in store, no purchase necessary",2026-12-16,true,42.3389666119762,-71.1077203061123,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,BUNDLE,3 tacos,$12,Enter Phone or Email at Checkout,2026-12-16,true,42.347296804825,-71.0814574594804,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,FREE_ITEM,anna's tote,null,"for first 100 guests with a purchase, Enter Phone or Email at Checkout",2026-12-16,true,42.347296804825,-71.0814574594804,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,FREE_ITEM,guac & chips,null,"with any Quesadilla, Enter Phone or Email at Checkout",2026-12-16,true,42.347296804825,-71.0814574594804,https://www.instagram.com/p/Dga4LjZlVsn/
+Anna's Taqueria,FREE_ITEM,regular burrito,null,"when you buy one, Enter Phone or Email at Checkout, Free regular burrito for the first 50 members in store, no purchase necessary",2026-12-16,true,42.347296804825,-71.0814574594804,https://www.instagram.com/p/Dga4LjZlVsn/
+ATLANTIC FISH COMPANY,FREE_ITEM,bonus card,$20 bonus card,with every $100 gift card purchase,2026-12-31,false,42.349349999749,-71.0812100012471,https://www.instagram.com/p/DgXlVPsja14/
+AVRA Boston,HAPPY_HOUR,cocktails and bites,null,weekdays from 4-6 PM,2026-12-08,false,42.3472800327278,-71.088464818753,https://www.instagram.com/p/DgIfrdwmHaQ/
+B. U. Einsteins Bagels,BUNDLE,brunch box for two,$10,for rewards members,2026-12-02,false,42.3501342353047,-71.1045466755221,https://www.instagram.com/p/DgYSHmDjevw/
+Back Bay Social Club,FREE_ITEM,bonus card,$25,with every $100 in gift cards,2026-12-24,false,42.3487400005114,-71.083445001804,https://www.instagram.com/p/DgQKoxSCbrY/
+BBQ Chicken,FREE_ITEM,exclusive limited-edition bb.q chicken x felix collab posters,1 poster,"Follow @bbqchickenus, like the post, and tag 2 friends in the comments. Giveaway for 5 lucky followers.",2026-12-15,true,42.3519899998077,-71.0643900011212,https://www.instagram.com/p/DgaQFgTm41P/
+BBQ Chicken,FREE_ITEM,exclusive limited-edition bb.q chicken x felix collab posters,1 poster,"Follow @bbqchickenus, like the post, and tag 2 friends in the comments. Giveaway for 5 lucky followers.",2026-12-15,true,42.3495197000102,-71.0952387639565,https://www.instagram.com/p/DgaQFgTm41P/
+Bill's Bar,FREE_ITEM,room fee and entertainment,null,Valid for January or February 2027 buyouts,2026-12-31,false,42.3473300004073,-71.0949900014223,https://www.instagram.com/p/DgIcUawmnzz/
+Blackbird Donuts,FREE_ITEM,bonus voucher,$20,Spend $100 on a gift card online,2026-12-11,true,42.3446538432116,-71.0994848563604,https://www.instagram.com/p/DgQLBI8BEXx/
+Blackbird Doughnuts & Sally's Sandwiches,FREE_ITEM,bonus voucher,$10,Spend $50 on a gift card online,2026-12-11,true,42.3459617317084,-71.0690993680975,https://www.instagram.com/p/DgQLBI8BEXx/
+Blue Bottle Coffee,PERCENT_OFF,almost everything sitewide,15%,null,2026-12-11,true,42.3508399996293,-71.0787900004094,https://www.instagram.com/reel/DgQOJRePxBn/
+Blue Bottle Coffee,PERCENT_OFF,almost everything sitewide,15%,null,2026-12-11,true,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgQOJRePxBn/
+Bootleg Special,DOLLAR_OFF,bonus gift card,$50,Buy $200 gift card,2026-12-06,false,42.3471867600745,-71.0684467751246,https://www.instagram.com/reel/DgP7Fu6sZ7l/
+Bootleg Special,DOLLAR_OFF,oysters,$1,"Friday late night, bar open til 2am or later, kitchen til 12am",2026-12-09,false,42.3471867600745,-71.0684467751246,https://www.instagram.com/reel/DgP7Fu6sZ7l/
+Bootleg Special,DOLLAR_OFF,oysters,$1,9-1am,2026-12-11,false,42.3471867600745,-71.0684467751246,https://www.instagram.com/reel/DgP7Fu6sZ7l/
+Bootleg Special,FREE_ITEM,beignets,Free,Buy $25 gift card,2026-12-06,false,42.3471867600745,-71.0684467751246,https://www.instagram.com/reel/Df6VXj9ssfR/
+Bootleg Special,FREE_ITEM,garlic noodles,Free,Buy $50 gift card,2026-12-06,false,42.3471867600745,-71.0684467751246,https://www.instagram.com/reel/Df6VXj9ssfR/
+Bootleg Special,HAPPY_HOUR,oysters,$1,"Thursdays 5pm, Friday & Saturday 9pm - 1am",2026-12-04,false,42.3471867600745,-71.0684467751246,https://www.instagram.com/reel/Df7RMRaMAUW/
+Boston Burger,DOLLAR_OFF,"smashburgers, chicken sandwiches, tenders, and late-night favorites",$4,Available during late-night menu hours (9-11 PM every night) in Boston and Cambridge,2026-12-11,false,42.346842000231,-71.0885060011098,https://www.instagram.com/reel/DgQDzz8ifIH/
+Boston Burger,HAPPY_HOUR,420 burger,$4.20,Monday through Friday from 4:20-5 PM,2026-12-08,false,42.346842000231,-71.0885060011098,https://www.instagram.com/reel/DgF3g8aDCOa/
+Boston Burger,HAPPY_HOUR,late night food,null,available late night,2026-12-04,false,42.346842000231,-71.0885060011098,https://www.instagram.com/reel/DgF3g8aDCOa/
+Boston Living Center,FREE_ITEM,"testing for hiv, syphilis, hepatitis c, chlamydia, and gonorrhea",Free,"No insurance necessary, incentives available",2026-12-15,false,42.3485791546518,-71.0730400126129,https://www.instagram.com/p/DgX-02LjZic/
+Boston Symphony Orchestra,PERCENT_OFF,select tickets,30%,"Valid for select tickets, including the BSO performance of Prokofiev and Sibelius on 2/4",2026-12-09,false,42.3428353847371,-71.0856886491896,https://www.instagram.com/p/DgYJjMOFMwF/
+Boston Symphony Orchestra,PERCENT_OFF,"select tickets for bso concerts, including celebrating philip glass at 90",30%,null,2026-12-09,false,42.3428353847371,-71.0856886491896,https://www.instagram.com/p/DgYJjMOFMwF/
+Boston Symphony Orchestra,PERCENT_OFF,tickets for the tchaikovsky symphonies nos. 3 and 4,30%,Valid for the performance on 1/19,2026-12-06,false,42.3428353847371,-71.0856886491896,https://www.instagram.com/p/DgYJjMOFMwF/
+Boston Symphony Orchestra,PERCENT_OFF,tickets to select bso concerts,30%,"select BSO concerts, including Tchaikovsky Symphonies Nos. 1 and 6",2026-12-04,false,42.3428353847371,-71.0856886491896,https://www.instagram.com/p/DgYJjMOFMwF/
+Boston Symphony Orchestra,PERCENT_OFF,tickets to select bso performances,30%,null,2026-12-13,false,42.3428353847371,-71.0856886491896,https://www.instagram.com/p/DgYJjMOFMwF/
+Buttermilk & Bourbon,FREE_ITEM,bonus card,$20 bonus card,for every $100 spent on gift cards,2026-12-25,false,42.3512800000284,-71.0786500008481,https://www.instagram.com/p/DgQkuYRBfr-/
+Cactus Club Cafe,FREE_ITEM,a full year of dining,$2400,"Follow cactusclubcafe, like this post, tag three friends",2026-12-08,false,42.3505300003438,-71.0739000016788,https://www.instagram.com/reel/Dga-8q9vlTM/
+Cactus Club Cafe,FREE_ITEM,"a full year of dining (valued at $2,400)","$2,400","Follow @cactusclubcafe, like the post, tag three friends. Giveaway ends December 8, 2026 at 11:59PM PDT. Open to legal residents of Canada (excluding Quebec), Massachusetts and Florida.",2026-12-08,false,42.3505300003438,-71.0739000016788,https://www.instagram.com/reel/Dga-8q9vlTM/
+Cafe Sauvage,PERCENT_OFF,egift cards,20%,Minimum purchase $100,2026-12-15,false,42.350497000302,-71.0895750009112,null
+Cafe Sauvage,PERCENT_OFF,egift cards $100+,20% off,Minimum purchase of $100,2026-12-15,false,42.350497000302,-71.0895750009112,null
+CAPITAL GRILLE,HAPPY_HOUR,cocktails and appetizers,null,Available in the lounge only. Monday to Friday 3-6PM. Availability varies by location and applicable law. Not available at NYC - MetLife or Salt Lake City locations.,2026-12-15,false,42.3475300006078,-71.0841100022055,https://www.instagram.com/reel/DgYcYgCPtsL/
+Capital One Cafe,PERCENT_OFF,bites by chef stephanie izard,15%,Capital One cardholders,2026-12-04,false,42.3496472541508,-71.0799210801756,https://www.instagram.com/p/DgYBs9IpQLz/
+Cava,FREE_ITEM,"food, bonus points, and top secret giveaways",null,"Join CAVA Rewards to participate, no purchase necessary",2026-12-15,true,42.3437677360696,-71.099574316135,https://www.instagram.com/reel/DgYnUkYx8o9/
+Cava,FREE_ITEM,"food, bonus points, and top secret giveaways",null,"Join CAVA Rewards to participate, no purchase necessary",2026-12-15,true,42.3499700000605,-71.0788400007776,https://www.instagram.com/reel/DgYnUkYx8o9/
+Cava,FREE_ITEM,"food, bonus points, and top secret giveaways",null,"Join CAVA Rewards to participate, no purchase necessary",2026-12-15,true,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgYnUkYx8o9/
+Charley's Philly Steaks,PERCENT_OFF,null,30%,"For Bite Club Members / Bite Club Rewards Members, on App order, special Cyber Monday Deal",2026-12-15,false,42.3381799997062,-71.106480001642,https://www.instagram.com/p/DgXt91cmIAC/
+Clover,DOLLAR_OFF,japanese sweet potato sandwich,$2,"Valid at FIN, PRU, HSC, and HFI locations. To celebrate our new app.",2026-12-08,false,42.347296804825,-71.0814574594804,https://www.instagram.com/p/DgF2pcOhaf-/
+Club Cafe,FREE_ITEM,admission,FREE,Before 10:00 PM on Saturday,2026-12-09,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission,Free,Before 10:00 PM on Saturday,2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission,null,Before 10:00 PM on Saturday Night House Party,2026-12-12,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission,FREE,Before 10:00 PM on Saturday Night House Party,2026-12-15,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission on club nights,Free,"VIP Membership, including New Year’s Eve",2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission on club nights,null,"VIP Membership, including New Year’s Eve",2026-12-12,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission on club nights,Free,"VIP Membership required, including New Year’s Eve",2026-12-15,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,admission on club nights,Free,"VIP Membership required, including New Year’s Eve",2026-12-16,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,"admission on club nights, including new year’s eve",Free,VIP Membership,2026-12-08,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,FREE_ITEM,"admission on club nights, including new year’s eve",Free,VIP Membership,2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgYJG-jpZtY/
+Club Cafe,OTHER,admission,FREE,Before 10:00 PM on Saturday Night House Party,2026-12-09,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/Df-kAmejWmg/
+Club Cafe,OTHER,admission on club nights,FREE,"VIP Membership, including New Year’s Eve",2026-12-09,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/Df-kAmejWmg/
+Club Cafe,OTHER,cover charge,FREE,Before 10PM on Fridays,2026-12-06,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/Df-kAmejWmg/
+Club Cafe,PERCENT_OFF,apps sandwiches & pizza,50%,Weekly dining specials,2026-12-06,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,apps sandwiches & pizza,50%,Half Price Weekly Dining Specials,2026-12-09,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,apps sandwiches & pizza,50% off,Weekly Dining Specials,2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,apps sandwiches & pizza,50%,Half Price Weekly Specials,2026-12-12,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,apps sandwiches & pizza,50%,Weekly Dining Specials,2026-12-16,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,"apps, pizza & sandwiches",1/2 price,Available 2pm-6pm,2026-12-13,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,"apps, sandwiches & pizza",Half Price,null,2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,"apps, sandwiches & pizza",50%,Ongoing weekly dining special,2026-12-15,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership,2026-12-02,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership,2026-12-06,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership,2026-12-08,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership,2026-12-09,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership required,2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership,2026-12-12,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership required,2026-12-15,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,dining,20%,VIP Membership required,2026-12-16,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food,20%,Show your Nikki Glaser show tickets to your server,2026-12-04,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food,20%,Show your Club cafe show ticket,2026-12-15,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your show ticket to one of our shows,2026-12-02,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your show ticket to one of our shows,2026-12-06,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your show ticket to one of our shows,2026-12-08,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your show ticket to one of our shows,2026-12-09,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your Club cafe show ticket,2026-12-11,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your Club cafe show ticket,2026-12-12,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your Club cafe show ticket,2026-12-15,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Club Cafe,PERCENT_OFF,food order,20%,Show your Club cafe show ticket,2026-12-16,false,42.3485589810978,-71.0722907816925,https://www.instagram.com/p/DgVF9PcjYzY/
+Coco Bubble Tea,DOLLAR_OFF,h5. hojicha bubble milk tea (medium),$1,With any drink purchased,2026-12-16,false,42.3449099996779,-71.0817900008921,https://www.instagram.com/p/DgbUvpvpRVf/
+Cold Stone Creamery,FREE_ITEM,bonus ecard,$15,"for every $50 in gift cards purchased on ColdStoneCreamery.com, online only",2026-12-31,false,42.347296804825,-71.0814574594804,https://www.instagram.com/p/DgQEVtUHGt4/
+Cold Stone Creamery,FREE_ITEM,ecard,$15,Receive a $15 BONUS eCard for every $50 in gift cards purchased on ColdStoneCreamery.com. Offer available online only.,2026-12-31,false,42.347296804825,-71.0814574594804,https://www.instagram.com/p/DgQEVtUHGt4/
+Contessa,BUNDLE,le steak fixe four-course dinner,$50,Available Sunday through Wednesday evenings on Ludlow Street,2026-12-08,false,42.3528299995459,-71.071600001604,https://www.instagram.com/p/DgIfwUwFcpf/
+Da Vinci Gelato & Waffle,HAPPY_HOUR,savory items,10% off,"Valid 3-5pm, Tues-Fri",2026-12-04,false,42.3414000000853,-71.0869500013799,https://www.instagram.com/reel/Df5uY2tMYPM/
+Daily Provisions,DOLLAR_OFF,gift card,$10,for every $75 spent on digital gift cards,2026-12-31,false,null,null,https://www.instagram.com/reel/DgQJjm1KqBb/
+Dani's Queer Bar,OTHER,bingo,No cover,"Every Tuesday night, 6pm-8pm",2026-12-15,false,42.3484600001693,-71.0843200018339,https://www.instagram.com/reel/DgYWAeus4l5/
+Dave's Hot Chicken,FREE_ITEM,drink,null,Download Dave's App,2026-12-06,false,42.3513781950777,-71.0657294121,https://www.instagram.com/p/DeKqbwDS-tU/
+Dave's Hot Chicken,FREE_ITEM,reward,null,Download Dave's App,2026-12-06,false,42.3513781950777,-71.0657294121,https://www.instagram.com/p/DeKqbwDS-tU/
+Dave's Hot Chicken,FIRST_ORDER,drink,Free Drink,Download Dave's App,2026-12-06,false,42.3448902357055,-71.096025709652,null
+Dave's Hot Chicken,FIRST_ORDER,reward,Free Reward,Download Dave's App,2026-12-06,false,42.3448902357055,-71.096025709652,null
+DAVIO'S,FREE_ITEM,$50 promotional gift card,$50,"for every $500 in Gift Cards purchased, no cash value, gratuity excluded",2026-12-31,false,42.3506821190006,-71.0703585128349,https://www.instagram.com/p/DgN64Vkhehq/
+DAVIO'S,FREE_ITEM,davio’s teddy bear,1 bear per child,Included with child's brunch ticket for the Holiday Teddy Bear Brunch,2026-12-20,false,42.3506821190006,-71.0703585128349,https://www.instagram.com/p/DgN64Vkhehq/
+DAVIO'S,PERCENT_OFF,gift cards,10%,online only,2026-12-02,false,42.3506821190006,-71.0703585128349,https://www.instagram.com/p/DgZ8RvZjL32/
+DD2 Dippin Dots,FREE_ITEM,$10 fandango promo code,$10,"Spend $15 at a participating Dippin' Dots location, while supplies last",2027-01-31,false,42.346730078074,-71.0986629781914,https://www.instagram.com/p/DgadtDqCGLw/
+Del's Lemonade (Vending 10),PERCENT_OFF,entire purchase,20%,Offer valid online and in-person.,2026-12-07,false,42.346730078074,-71.0986629781914,https://www.instagram.com/p/DgYqXVkOALc/
+Del's Lemonade (Vending 10),PERCENT_OFF,null,20%,Valid online and in-person,2026-12-12,false,42.346730078074,-71.0986629781914,https://www.instagram.com/p/DgYqXVkOALc/
+Domino's Pizza,FREE_ITEM,"minecraft dungeons ii in-game item (cape, pet, or skin)",1 in-game item,Domino's Rewards members only. Qualifying online purchase of Domino's. Limit 10/order. Minecraft Dungeons II game required and sold separately.,2027-01-03,false,42.3477083306536,-71.1058215055084,https://www.instagram.com/p/DfSRpG7kQX3/
+Domino's Pizza,PERCENT_OFF,menu-priced pizzas,50%,null,2026-12-09,false,42.3477083306536,-71.1058215055084,https://www.instagram.com/reel/DgXkcfLSnSW/
+Dunkin Donuts @ MBTA Station,FREE_ITEM,classic donut,Free,"Limit one free classic donut with drink purchase per member per Friday during the promotion. Excludes fancies and specialty donuts. Free classic donut and qualifying drink purchase must be added to the same order. Offer valid at participating U.S. Dunkin' stores by Dunkin' Rewards members who order ahead in the Dunkin' App, scan their Dunkin' Rewards ID at checkout or pay with an enrolled Dunkin' card. Cannot be combined with any other offer, promotion or coupon. Qualifying drink purchase cannot be part of Meal Deal.",2026-12-11,true,42.3472779181476,-71.0754514005549,https://www.instagram.com/p/DgIZmjehZHp/
+Dunkin Donuts,FREE_ITEM,classic donut,Free,"Limit one free classic donut with drink purchase per member per Friday during the promotion. Excludes fancies and specialty donuts. Free classic donut and qualifying drink purchase must be added to the same order. Offer valid at participating U.S. Dunkin' stores by Dunkin' Rewards members who order ahead in the Dunkin' App, scan their Dunkin' Rewards ID at checkout or pay with an enrolled Dunkin' card. Cannot be combined with any other offer, promotion or coupon. Qualifying drink purchase cannot be part of Meal Deal.",2026-12-11,true,42.3419327571893,-71.0865009282805,https://www.instagram.com/p/DgIZmjehZHp/
+DUNKIN',FREE_ITEM,classic donut,Free,"Limit one free classic donut with drink purchase per member per Friday during the promotion. Excludes fancies and specialty donuts. Free classic donut and qualifying drink purchase must be added to the same order. Offer valid at participating U.S. Dunkin' stores by Dunkin' Rewards members who order ahead in the Dunkin' App, scan their Dunkin' Rewards ID at checkout or pay with an enrolled Dunkin' card. Cannot be combined with any other offer, promotion or coupon. Qualifying drink purchase cannot be part of Meal Deal.",2026-12-11,true,42.3496499998468,-71.0800100013895,https://www.instagram.com/p/DgIZmjehZHp/
+Earl's Kitchen and Bar,BUNDLE,holiday bonus card,20 dollar bonus card for every 100 dollars spent,Valid for every $100 spent on digital or physical gift cards online and in-restaurant.,2027-01-01,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DfNHLRyRFn2/
+Earl's Kitchen and Bar,FREE_ITEM,happy hour experience for entire office,$500,"Follow @earlsrestaurant, like the post, and tag who you're bringing. Open to Greater Toronto Area and Canadian residents (excluding Quebec).",2026-12-08,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgVNXkyxVjy/
+Earl's Kitchen and Bar,FREE_ITEM,ultimate après experience with a $300 gift card and two thermal journeys at scandinave spa,300 CAD,"Follow @earlsrestaurant and @scandinavewhis, like the post, tag your après partner. Open to Canada residents only, excluding Quebec.",2026-12-06,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgVNXkyxVjy/
+Earl's Kitchen and Bar,HAPPY_HOUR,petite steak frites,null,null,2026-12-08,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgFvjOSzm2D/
+Earl's Kitchen and Bar,OTHER,200 dollar earls gift card and 200 dollar charity donation,400 dollars,"Like the post, follow earlsrestaurant and earlsrestaurantusa, tag a charity in the comments",2026-12-08,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgaXAqfxZfo/
+Eataly 1St. Floor,FIRST_ORDER,grocery delivery,$25 off,Spend $75 or more on your first Instacart order with Eataly,2026-12-08,false,42.347296804825,-71.0814574594804,null
+Eataly 1St. Floor,FIRST_ORDER,null,$25 off,Spend $75 or more on your first Instacart order with Eataly,2026-12-06,false,42.347296804825,-71.0814574594804,null
+Eataly 1St. Floor,FREE_ITEM,bonus certificate worth 20% of gift card value,20%,Purchase in-store a gift card of $100 or more. Valid 1/2/27–3/31/27 at participating U.S. locations; not valid 2/14/27.,2026-12-31,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgQQ-yaOKu6/
+Eataly 1St. Floor,FREE_ITEM,shipping,Free shipping over $135,Orders over $135,2026-12-06,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgQQ-yaOKu6/
+Eataly 1St. Floor,OTHER,shipping,Free shipping over $135,Orders over $135,2026-12-06,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgGvNpSAKrA/
+Eataly 1St. Floor,PERCENT_OFF,gluten-free casarecce pasta,20%,null,2026-12-15,false,42.347296804825,-71.0814574594804,https://www.instagram.com/reel/DgQQ-yaOKu6/
+El Jefe's Taqueria of Kenmore Sq.,FREE_ITEM,churro bites,null,"Buy 'Family Feast', valid on online orders placed through website/app",2026-12-31,true,42.349177847537,-71.0965751552138,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria of Kenmore Sq.,FREE_ITEM,guac & queso,no upcharge,null,2026-12-08,true,42.349177847537,-71.0965751552138,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria of Kenmore Sq.,FREE_ITEM,taco,null,find the hidden star at El Jefe's Taqueria in Bethlehem,2026-12-28,true,42.349177847537,-71.0965751552138,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria of Northeastern,FREE_ITEM,churro bites,null,"Buy 'Family Feast', valid on online orders placed through website/app",2026-12-31,true,42.3421787881163,-71.0862403940666,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria of Northeastern,FREE_ITEM,guac & queso,no upcharge,null,2026-12-08,true,42.3421787881163,-71.0862403940666,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria of Northeastern,FREE_ITEM,taco,null,find the hidden star at El Jefe's Taqueria in Bethlehem,2026-12-28,true,42.3421787881163,-71.0862403940666,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria,FREE_ITEM,churro bites,null,"Buy 'Family Feast', valid on online orders placed through website/app",2026-12-31,true,42.3522257658082,-71.0649096939438,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria,FREE_ITEM,guac & queso,no upcharge,null,2026-12-08,true,42.3522257658082,-71.0649096939438,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria,FREE_ITEM,taco,null,find the hidden star at El Jefe's Taqueria in Bethlehem,2026-12-28,true,42.3522257658082,-71.0649096939438,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria,FREE_ITEM,churro bites,null,"Buy 'Family Feast', valid on online orders placed through website/app",2026-12-31,true,42.3519100000067,-71.1188900018051,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria,FREE_ITEM,guac & queso,no upcharge,null,2026-12-08,true,42.3519100000067,-71.1188900018051,https://www.instagram.com/p/DgSvbJ_FOuu/
+El Jefe's Taqueria,FREE_ITEM,taco,null,find the hidden star at El Jefe's Taqueria in Bethlehem,2026-12-28,true,42.3519100000067,-71.1188900018051,https://www.instagram.com/p/DgSvbJ_FOuu/
+EVA,OTHER,beaujolais nouveau ribeye special,null,available for a limited time only,2026-12-06,false,42.3492415562367,-71.084448722561,https://www.instagram.com/reel/Df-sHl8phnP/
+Far Out Ice Cream,OTHER,pint of ice cream,null,Pint Night event at Cleveland Circle shop,2026-12-09,false,42.3448623969106,-71.1016047414776,https://www.instagram.com/reel/DgJF2fRiqy8/
+FINAGLE-A-BAGEL,FREE_ITEM,regular size hot or iced coffee,Free,Buy a Finagle's Famous Egg Sandwich at Osterville location only,2026-12-06,false,42.3508712265314,-71.0755896276452,https://www.instagram.com/p/Df-ZDhxObQS/
+Five Guys,FREE_ITEM,digital bonus card,$10,"Buy $50, 1 Bonus Card Per Transaction, Online only",2027-03-01,false,42.3422500000342,-71.0861400008474,https://www.instagram.com/p/DgNYsByl7VT/
+FLOUR BAKERY & CAFE,DOLLAR_OFF,first order,$10,referred by a friend and using code at checkout,2026-12-12,false,42.3483900000465,-71.0738400013422,https://www.instagram.com/p/DgNMFxwl7z5/
+FLOUR BAKERY & CAFE,FREE_ITEM,bonus value on gift card purchases,"$10 bonus on $100, $12.50 on $125, $15 on $150",spend $100 or more on gift cards,2026-12-24,false,42.3483900000465,-71.0738400013422,https://www.instagram.com/reel/Det0dUMRbHY/
+FLOUR BAKERY & CAFE,FREE_ITEM,box of pastries,Free,participate in the Holiday Window Challenge,2026-12-12,false,42.3483900000465,-71.0738400013422,https://www.instagram.com/reel/Det0dUMRbHY/
+FLOUR BAKERY & CAFE,PERCENT_OFF,next month's club membership fee,25%,referring a friend for the month of December only,2026-12-31,false,42.3483900000465,-71.0738400013422,null
+Fomu Ice Cream,BOGO,pints,null,Seasonal sale pints as we make room for Holiday favorites,2026-12-15,false,42.3449237782366,-71.1006866221154,https://www.instagram.com/p/DgXPXssR4PV/
+GAME ON FENWAY PARK,DOLLAR_OFF,wings,50¢,During Ohio State vs. Michigan game,2026-12-12,false,42.347024033404,-71.0983903027518,https://www.instagram.com/reel/DgS9YK6xqti/
+GAME ON FENWAY PARK,OTHER,wings,50¢,Saturday at noon,2026-12-11,false,42.347024033404,-71.0983903027518,https://www.instagram.com/p/Dgam--XHRBd/
+GAME ON FENWAY PARK,OTHER,wings,50¢,Ohio State vs. Michigan game,2026-12-12,false,42.347024033404,-71.0983903027518,https://www.instagram.com/p/Dgam--XHRBd/
+GAME ON FENWAY PARK,OTHER,wings and coal-fired pizza,50¢,During Patriots vs. Bills game,2026-12-06,false,42.347024033404,-71.0983903027518,https://www.instagram.com/p/Dgam--XHRBd/
+George Howell Coffee,FREE_ITEM,dairy mug,complimentary,Comes with the purchase of the special Best of Panama coffee presale.,2026-12-08,false,42.3478910444,-71.0885104171206,https://www.instagram.com/p/DgIF88ciYSx/
+Gyroscope/Sprout/Bos Hse of Pizza,PERCENT_OFF,online orders,10%,Applied at checkout for online orders,2026-12-08,false,42.3412739992721,-71.0873360005728,null
+Insomnia Cookies,FREE_ITEM,insomnia cookie moon plushie,1 plushie,"Follow insomniacookies, like this post, and comment with your favorite Insomnia cookie flavor",2026-12-06,true,42.3512154426887,-71.0756444408417,https://www.instagram.com/p/Df-OvQ-S_fr/
+Insomnia Cookies,FREE_ITEM,insomnia cookie moon plushie,1 plushie,"Follow insomniacookies, like this post, and comment with your favorite Insomnia cookie flavor",2026-12-06,true,42.3495399999362,-71.1054000008892,https://www.instagram.com/p/Df-OvQ-S_fr/
+KING'S/THE 88 CLUB,FREE_ITEM,tab,100% off,Roll 8 twice in a row,2026-12-04,false,42.347065000482,-71.0856430007989,https://www.instagram.com/p/Df5mq9nGm3X/
+Krasi,HAPPY_HOUR,aperitivo,null,Available during Fall Fridays and dinner,2026-12-02,false,42.3486810004316,-71.0841020007143,https://www.instagram.com/p/Df4yMPdiAEG/
+La Maison du Chocolat,FIRST_ORDER,free shipping,null,Must join loyalty program and opt in for newsletters to receive the promotional code. 1 use per customer. Must be logged in to redeem.,2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,free shipping,Free Shipping,"Must join loyalty program and opt in for newsletters, 1 use per customer, logged in to redeem, valid online only, USA & Canada",2026-12-16,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,shipping,Free shipping,"First order, must join loyalty program and subscribe to newsletter",2026-12-06,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,shipping,Free shipping,"On your first order, sign up for the newsletter",2026-12-08,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,shipping,Free,"First order, subscribe to newsletter",2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,shipping,null,"First order, must join loyalty program and opt in for newsletters, 1 use per customer",2026-12-13,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,shipping,FREE,first order / subscribe to newsletter,2026-12-15,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FIRST_ORDER,shipping on your first order,free shipping,Must join loyalty program and opt in for newsletters to receive the promotional code. 1 use per customer. Must be logged in to redeem. Valid Online Only.,2026-12-08,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,coffret maison,Free item,Members spend $200,2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,coffret maison 40pc,Free,Members spend $200,2026-12-13,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,dark mendiant,null,Members spend $70,2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,dark mendiant,Free,Members spend $70,2026-12-13,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,macaron gift box 2 pieces,2 pieces,First 100 guests,2026-12-08,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,macaron gift box 2 pieces,null,First 100 guests,2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,macaron gift box 2 pieces,Free,First 100 guests,2026-12-13,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,macaron gift box 2 pieces,FREE,First 100 guests,2026-12-15,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,parisian bar bundle,Free item,Members spend $140,2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,parisian bar bundle,Free,Members spend $140,2026-12-13,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,FREE_ITEM,shipping,FREE,Orders $90+,2026-12-15,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,OTHER,shipping,Free shipping,"Subscribe to newsletter, first order",2026-12-11,false,42.3487435752893,-71.0815104632107,null
+La Maison du Chocolat,OTHER,shipping,free,on orders $90+,2026-12-15,false,42.3487435752893,-71.0815104632107,null
+Legal Sea Foods,BUNDLE,"express lunch combo (petit sandwich, cup of clam chowder or lobster bisque, fries, and coleslaw)",Under $35,"Available during lunch service at all locations except Harborside, Long Wharf, and Airports. Dine-in only. Not available for takeout.",2026-12-02,true,42.347173622125,-71.0780236304791,https://www.instagram.com/p/DgP75PTorHn/
+Legal Sea Foods,BUNDLE,"express lunch combo (petit sandwich, cup of clam chowder or lobster bisque, fries, and coleslaw)",Under $35,"Available during lunch service at all locations except Harborside, Long Wharf, and Airports. Dine-in only. Not available for takeout.",2026-12-02,true,42.3518260006049,-71.0699000009303,https://www.instagram.com/p/DgP75PTorHn/
+Life Alive Cafe,DOLLAR_OFF,bonus card,$10,Spend $50 on gift cards,2026-12-31,true,42.3450929634199,-71.0704110289209,https://www.instagram.com/reel/DgQyaIRRgYS/
+Life Alive,DOLLAR_OFF,bonus card,$10,Spend $50 on gift cards,2026-12-31,true,42.3516100003626,-71.0728400007132,https://www.instagram.com/reel/DgQyaIRRgYS/
+Lobstah On A Roll,BUNDLE,lobster roll,$28,null,2026-12-09,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgJl1PdjSEI/
+Lobstah On A Roll,DOLLAR_OFF,clam chowdah,$9,delivered right to your couch before tip-off,2026-12-08,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/Dgbnl20APHo/
+Lobstah On A Roll,DOLLAR_OFF,clam chowdah,$9,Available on Newbury,2026-12-16,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/Dgbnl20APHo/
+Lobstah On A Roll,DOLLAR_OFF,lobster roll,28,"Dine-in, with purchase, one per table",2026-12-04,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/Dgbnl20APHo/
+Lobstah On A Roll,DOLLAR_OFF,lobster roll,28,null,2026-12-09,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/Dgbnl20APHo/
+Lobstah On A Roll,FREE_ITEM,clam chowdah,1 free cup,"Show today's post in-store, dine-in, with purchase, one per table",2026-12-02,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,clam chowdah,null,"Show today's post in-store with your purchase (dine-in, one per table)",2026-12-06,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,clam chowdah,1 free cup,Bring in your Bruins ticket,2026-12-16,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of chowdah,FREE,Flash game tickets with your meal or show today's post at the counter,2026-12-02,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of chowdah,null,"With your meal, dine-in, one per table, show post to your server",2026-12-04,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of chowdah,Free,"Bring in your Celtics, Bruins, or Revolution ticket with your meal (dine-in, with purchase, one per table)",2026-12-06,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of chowdah,1 free cup,"Bring in your game ticket (any game!) or show this post with your purchase (dine-in, one per table).",2026-12-08,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of chowdah,null,"With purchase, dine-in, 1 per table. Bring today's or an upcoming game ticket, or show today's post at the register.",2026-12-16,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of clam chowdah,1 free cup,"Flash a game ticket (today's or upcoming) or show today's post in-store, dine-in with purchase, 1 per table.",2026-12-02,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,FREE_ITEM,cup of clam chowdah,null,"dine-in, w/ purchase, 1/table, show today's post or C's, B's, or Pats ticket",2026-12-13,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,OTHER,lobster roll,28 dollars,delivered before the puck drops for the second period,2026-12-06,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,OTHER,lobster roll,$28,null,2026-12-08,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,OTHER,lobster roll,$28,Valid for the second frame,2026-12-11,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,OTHER,masshole steak & cheese,$16,null,2026-12-16,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/DgZBgciFMZC/
+Lobstah On A Roll,PERCENT_OFF,null,5%,Flash your valid student ID (up to a $30 maximum per purchase—each person shows their own ID!),2026-12-06,false,42.3493100008142,-71.0827400017232,https://www.instagram.com/p/Df-Do8Am_2p/
+Loretta's Last Call/Back Door Donuts,FREE_ITEM,$25 bonus card,$25,Buy $100 in gift cards,2026-12-24,false,42.3473121930818,-71.0944894595956,https://www.instagram.com/p/DgQKzdOCYnS/
+Love Art Sushi,FREE_ITEM,gift card,null,Gift card scavenger hunt every Friday at Berklee Boston Campus,2026-12-11,false,42.3466500001469,-71.0877200012384,https://www.instagram.com/p/DgL5d3jlCHI/
+Love Art Sushi,PERCENT_OFF,null,10%,student discount,2026-12-06,false,42.3466500001469,-71.0877200012384,https://www.instagram.com/reel/DgBfOZ1HD9g/
+Lucky Strike Fenway,BOGO,games,"Buy two games, get the third 50% off",Daily | Open – Close,2026-12-02,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,BOGO,games,50% off third game,"Buy two games, get the third 50% off",2026-12-08,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,BUNDLE,"family unlimited (unlimited bowling, shoes included, select appetizers, craft lemonades, and dirty sodas)",$22.99,Every Saturday and Sunday from 11AM to 3PM,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"family unlimited (unlimited bowling, shoes included, select appetizers, craft lemonades, dirty sodas)",$22.99,Every Saturday & Sunday from 11AM - 3PM,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,family unlimited bowling,$22.99,"Every Saturday & Sunday from 11AM - 3PM, includes shoes",2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,family unlimited bowling with shoes included,$22.99,Saturday and Sunday from 11AM - 3PM,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"family unlimited bowling with shoes included, plus select appetizers, craft lemonades, and dirty sodas",$22.99,Every Saturday & Sunday from 11AM - 3PM,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"family unlimited bowling with shoes included, select appetizers, craft lemonades, and dirty sodas",$22.99,Saturday & Sunday 11AM - 3PM,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"family unlimited bowling, shoes included",$22.99,null,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"family unlimited bowling, shoes included, select appetizers, craft lemonades and dirty sodas",$22.99,Saturday & Sunday from 11AM - 3PM,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,family unlimited: unlimited bowling and shoes,$22.99,Available Saturday & Sunday 11AM - 3PM,2026-12-16,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"night strike (unlimited bowling, shoes included, food & drink specials)",$26.99,null,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,night strike unlimited bowling,$26.99,Includes shoes and food & drink specials,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,night strike unlimited bowling with shoes included,$26.99,Daily open to close,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,night strike unlimited bowling with shoes included and food & drink specials,$26.99,null,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"night strike unlimited bowling with shoes included, plus food & drink specials",$26.99,Daily Open - Close,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"night strike unlimited bowling, shoes included",$26.99,null,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"night strike unlimited bowling, shoes included, and food & drink specials",$26.99,null,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,night strike: unlimited bowling and shoes,$26.99,null,2026-12-16,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,two shareable apps,low per-person price,Saturday & Sunday | 11AM – 3PM,2026-12-16,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"two shareable apps, discounted craft lemonades, and dirty sodas",null,Saturday & Sunday | 11AM – 3PM,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,unlimited bowling and shoes,$26.99,Night Strike,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,unlimited bowling and shoes,$22.99,Every Saturday and Sunday from 11AM to 3PM,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,unlimited bowling and shoes with food & drink specials,$26.99,Night Strike,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,unlimited bowling with shoes included,$22.99,Every Saturday & Sunday | 11AM - 3PM,2026-12-16,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"unlimited bowling, shoes included",$22.99,null,2026-12-02,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"unlimited bowling, shoes included",$26.99,Night Strike,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"unlimited bowling, shoes included, food & drink specials",$26.99,Night Strike,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,BUNDLE,"unlimited bowling, shoes included, select appetizers, craft lemonades and dirty sodas",$22.99,Every Saturday & Sunday | 11AM - 3PM,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DgP2CskIJnX/
+Lucky Strike Fenway,DOLLAR_OFF,"family unlimited (unlimited bowling, shoes included)",$22.99,null,2026-12-02,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,DOLLAR_OFF,family unlimited bowling and shoes,22.99,Every Saturday & Sunday | 11AM - 3PM,2026-12-15,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,DOLLAR_OFF,"night strike (unlimited bowling, shoes included)",$26.99,null,2026-12-02,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,DOLLAR_OFF,night strike bowling and shoes,26.99,null,2026-12-15,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,DOLLAR_OFF,unlimited bowling and shoes,22.99,Every Saturday & Sunday from 11AM - 3PM,2026-12-06,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,FREE_ITEM,birthday bowling,Free for the birthday star,Book a party this fall,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday bowling,birthday star bowls free,Book a party this fall,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday bowling for the birthday star,Free,Book a party this fall,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday party bowling for the birthday star,Free,Book a party this fall,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowling,Free,Book a party this fall,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowling,Free,Book a party this fall,2026-12-09,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowling,Free,Book a party this fall,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls,null,Book a party this fall,2026-12-02,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls,Free,Book a party this fall,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls,Free,Book a party this fall,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls free,free bowling for the birthday star,Book a party this fall,2026-12-02,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls free,null,Book a party this fall,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls free,100%,Book a party this fall,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls free,null,Book a party this fall,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls free,Free,Book a party this fall,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,birthday star bowls free,null,Book a party this fall,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,FREE_ITEM,bonus,$25 Bonus,Buy a $100 gift card,2026-12-27,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/reel/DfiMcL6gvjf/
+Lucky Strike Fenway,HAPPY_HOUR,"family unlimited (unlimited bowling, shoes included)",$22.99,"Every Saturday & Sunday from 11AM - 3PM, walk-in only",2026-12-12,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,HAPPY_HOUR,family unlimited bowling,$22.99,"Every Saturday & Sunday 11AM - 3PM, includes shoes and select specials",2026-12-06,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,HAPPY_HOUR,"unlimited bowling, shoes included",$22.99,Every Saturday & Sunday from 11AM - 3PM,2026-12-15,false,42.3474111749566,-71.0944226622201,null
+Lucky Strike Fenway,OTHER,"buy two games, get the third 50% off",50% off third game,Daily Open - Close,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,"buy two games, get the third 50% off",50% off third game,Daily | Open – Close,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,family unlimited (unlimited bowling and shoes),$22.99,Every Saturday & Sunday from 11AM to 3PM,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,family unlimited bowling and shoes,$22.99,"Unlimited bowling, shoes included",2026-12-09,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,"family unlimited bowling, shoes included",$22.99,Every Saturday & Sunday 11AM - 3PM,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,"family unlimited bowling, shoes included",$22.99,Every Saturday & Sunday | 11AM - 3PM,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,night strike (unlimited bowling and shoes),$26.99,null,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,"night strike (unlimited bowling, shoes included)",$26.99,Walk-in only,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,night strike unlimited bowling and shoes,$26.99,"Unlimited bowling, shoes included",2026-12-09,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,night strike unlimited bowling and shoes,$26.99,null,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,"night strike unlimited bowling, shoes included",$26.99,null,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,third bowling game,50% off,"Buy two games, get the third 50% off; Daily Open-Close",2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,third game,50% off,"Buy two games, get the third 50% off; Daily Open to Close",2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,third game 50% off,50% off third game,"Buy two games, get the third 50% off; Daily Open - Close",2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,third game of bowling,50% off,"Buy two games, get the third 50% off",2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,OTHER,unlimited bowling,null,every Friday and Saturday night,2026-12-04,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/Df8C5_xDWRC/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50% off,Every Wednesday | Open – Close,2026-12-02,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50%,Every Wednesday | Open – Close,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50%,Every Wednesday | Open - Close,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50% off,Every Wednesday | Open – Close,2026-12-09,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50%,Every Wednesday | Open – Close,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50%,Every Wednesday | Open – Close,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50%,Every Wednesday open to close,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,arcade play,50%,Every Wednesday | Open – Close,2026-12-16,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday events,10% off,Valid through 11/30/26 for holiday events held 11/2/26–1/31/27,2027-01-31,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday parties,10% off,null,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday parties,10%,null,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday parties,10% off,null,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday parties,10%,null,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday parties,10%,null,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,holiday parties,10% off,Valid through 11/30/26 for holiday events held 11/2/26–1/31/27,2027-01-31,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,lane reservations,20%,null,2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,lane reservations,20%,null,2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,lane reservations,20%,null,2026-12-09,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,lane reservations,20%,null,2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,lane reservations,20%,null,2026-12-12,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,lane reservations,20%,null,2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,parties & events,15%,Valid for events held by 12/30/26,2026-12-30,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,the third game,50%,"Buy two games, get the third 50% off! Daily from open to close",2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game,50% off,"Buy two games, get the third 50% off",2026-12-02,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game,50% off,"Buy two games, get the third 50% off",2026-12-09,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game,50% off,"Buy two games, get the third 50% off",2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game 50% off,50% off,"Buy two games, get the third 50% off; Daily Open to Close",2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game of bowling,50% off,"Buy two games, get the third 50% off. Daily Open to Close.",2026-12-06,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game of bowling,50%,"Buy two games, get the third 50% off; walk-in only",2026-12-08,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game of bowling,50%,"Buy two games, get the third 50% off. Daily | Open – Close",2026-12-11,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game of bowling,50% off,"Buy two games, get the third 50% off. Daily Open – Close.",2026-12-15,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Lucky Strike Fenway,PERCENT_OFF,third game of bowling,50%,"Buy two games, get the third 50% off! Daily Open – Close",2026-12-16,false,42.3474111749566,-71.0944226622201,https://www.instagram.com/p/DfaTwc8jfyk/
+Luke's Lobster,FREE_ITEM,gift card,50,order $500 in catering,2027-01-03,false,42.3485408620538,-71.0792430147548,https://www.instagram.com/reel/DgJMiyGs8gN/
+Luke's Lobster,PERCENT_OFF,coupon,10%,null,2026-12-08,false,42.3485408620538,-71.0792430147548,https://www.instagram.com/p/DgPvNAEm7GJ/
+Luke's Lobster,PERCENT_OFF,lobster / next order,10%,Sign up for our emails,2026-12-08,false,42.3485408620538,-71.0792430147548,https://www.instagram.com/p/DgPvNAEm7GJ/
+Luke's Lobster,PERCENT_OFF,next order,10%,Sign up for emails,2026-12-16,false,42.3485408620538,-71.0792430147548,https://www.instagram.com/p/DgPvNAEm7GJ/
+Luke's Lobster,PERCENT_OFF,sitewide,25%,null,2026-12-08,false,42.3485408620538,-71.0792430147548,https://www.instagram.com/p/DgPvNAEm7GJ/
+M.J. O'CONNOR'S,FREE_ITEM,$25 bonus card,$25,for every $100 in eGift cards purchased online through 12/31,2026-12-31,false,42.3511433421353,-71.0689495769922,https://www.instagram.com/p/DgLM4iCFXev/
+M.J. O'CONNOR'S,FREE_ITEM,$25 holiday bonus card,$25,for every $100 in eGift cards purchased online,2026-12-31,false,42.3511433421353,-71.0689495769922,https://www.instagram.com/p/DgLM4iCFXev/
+Matsu Nori Handroll Bar,DOLLAR_OFF,promo card,$25,"Buy $200 gift card, e-giftcards only",2026-12-25,false,42.3467900007022,-71.1057300008277,https://www.instagram.com/p/DgYVwWgoMs0/
+MELTWICH,OTHER,canadian hockey getaway and official jerseys,10000,Enjoy an eligible Hellmann's menu item at Meltwich locations and receive a QR code to enter the giveaway.,2026-12-11,false,42.3517762391835,-71.1244910984402,https://www.instagram.com/reel/Df7gTHfCPc_/
+MELTWICH,OTHER,null,null,for students,2026-12-04,false,42.3517762391835,-71.1244910984402,https://www.instagram.com/reel/Df7gTHfCPc_/
+Mighty Squirrel Fenway,OTHER,new year's eve early bird ticket,$25,Online until 5PM on 12/31,2026-12-31,false,42.3471108141097,-71.101179660885,https://www.instagram.com/p/DgK6L1biT-m/
+MISTRAL,DOLLAR_OFF,bonus card,100,Gift card purchase,2027-12-31,false,42.3482485657918,-71.0726908088468,https://www.instagram.com/p/DgYLp8xAXUg/
+NAYA,FIRST_ORDER,null,$3,Download the NAYA app or create an account through the NAYA website,2026-12-02,false,42.3444624385676,-71.1010982758041,null
+NAYA,FIRST_ORDER,null,$3,Download the NAYA app or create an account through the NAYA website,2026-12-06,false,42.3444624385676,-71.1010982758041,null
+NAYA,FREE_ITEM,mezze tray,null,catering orders over $250,2026-12-31,true,42.3444624385676,-71.1010982758041,https://www.instagram.com/p/DgaYYcdm98S/
+NAYA,FREE_ITEM,naya sweater,1 NAYA sweater,"Follow eatnaya, like the post, tag a friend, give-away contest entry",2026-12-15,true,42.3444624385676,-71.1010982758041,https://www.instagram.com/p/DgaYYcdm98S/
+NAYA,FREE_ITEM,mezze tray,null,catering orders over $250,2026-12-31,true,42.3505300003438,-71.0739000016788,https://www.instagram.com/p/DgaYYcdm98S/
+NAYA,FREE_ITEM,naya sweater,1 NAYA sweater,"Follow eatnaya, like the post, tag a friend, give-away contest entry",2026-12-15,true,42.3505300003438,-71.0739000016788,https://www.instagram.com/p/DgaYYcdm98S/
+Pavement Coffee House,BOGO,coffee bags,50% off second item,Black Friday sale,2026-12-06,false,42.3488600006278,-71.0844000009627,https://www.instagram.com/p/Df-JH4al3_g/
+Pavement Coffee House,BOGO,coffee bags,50% OFF,Black Friday Sale,2026-12-08,false,42.3488600006278,-71.0844000009627,https://www.instagram.com/p/Df-JH4al3_g/
+Pavement Coffee House,DOLLAR_OFF,any drink,$5 off,Buy a $25 gift card in-store,2026-12-08,false,42.3488600006278,-71.0844000009627,https://www.instagram.com/p/DgQs-N9F1a9/
+Pavement Coffee House,FIRST_ORDER,webstore order,15% off,Join our newsletter,2026-12-06,false,42.3488600006278,-71.0844000009627,null
+Pavement Coffee House,FIRST_ORDER,webstore order,15% off,Sign up for the newsletter / first webstore order,2026-12-08,false,42.3488600006278,-71.0844000009627,null
+Pavement Coffee House,FIRST_ORDER,webstore order,15% off,Sign up for newsletter / first webstore order,2026-12-15,false,42.3488600006278,-71.0844000009627,null
+Pavement Coffeehouse,BOGO,coffee bags,50% off second item,Black Friday Sale,2026-12-06,false,42.3416326283755,-71.0869800510977,https://www.instagram.com/p/Df-JH4al3_g/
+Pavement Coffeehouse,BOGO,coffee bags,50% OFF,Black Friday Sale,2026-12-08,false,42.3416326283755,-71.0869800510977,https://www.instagram.com/p/Df-JH4al3_g/
+Pavement Coffeehouse,DOLLAR_OFF,any drink,$5 off,Buy a $25 gift card in-store,2026-12-08,false,42.3416326283755,-71.0869800510977,https://www.instagram.com/p/DgQs-N9F1a9/
+Pavement Coffeehouse,FIRST_ORDER,webstore order,15% off,Sign up for newsletter,2026-12-06,false,42.3416326283755,-71.0869800510977,null
+Pavement Coffeehouse,FIRST_ORDER,webstore order,15% off,Sign up for the newsletter / first webstore order,2026-12-08,false,42.3416326283755,-71.0869800510977,null
+Pavement Coffeehouse,FIRST_ORDER,webstore order,15% off,Sign up for newsletter / first webstore order,2026-12-15,false,42.3416326283755,-71.0869800510977,null
+Penguin Pizza,BUNDLE,big mac taco (2),$5,"Friday only, 11am-3pm, dine-in only with beverage purchase, $10 to go, no modifications",2026-12-15,false,42.3340964535381,-71.1054809636784,https://www.instagram.com/p/DgYLLJ2hqFk/
+Penguin Pizza,BUNDLE,"pasta special (chicken, cherry tomato, cream pesto sauce over rigatoni)",$5,"Tuesday only, 11am-3pm, dine-in only with beverage purchase, $10 to go, no modifications",2026-12-15,false,42.3340964535381,-71.1054809636784,https://www.instagram.com/p/DgYLLJ2hqFk/
+Penguin Pizza,BUNDLE,sausage quesadilla with side of salsa,$5,"Wednesday only, 11am-3pm, dine-in only with beverage purchase, $10 to go, no modifications",2026-12-15,false,42.3340964535381,-71.1054809636784,https://www.instagram.com/p/DgYLLJ2hqFk/
+Penguin Pizza,BUNDLE,teriyaki chicken wrap with fries,$5,"Thursday only, 11am-3pm, dine-in only with beverage purchase, $10 to go, no modifications",2026-12-15,false,42.3340964535381,-71.1054809636784,https://www.instagram.com/p/DgYLLJ2hqFk/
+Penguin Pizza,BUNDLE,turkey sandwich with fries,$5,"Monday only, 11am-3pm, dine-in only with beverage purchase, $10 to go, no modifications",2026-12-15,false,42.3340964535381,-71.1054809636784,https://www.instagram.com/p/DgYLLJ2hqFk/
+Ramsay's Kitchen,OTHER,gift card,null,Get a little extra on gift card purchases for Black Friday,2026-12-11,false,42.3487009998337,-71.0816320010979,https://www.instagram.com/p/DgQB8ShDxu8/
+Reunion BBQ,BUNDLE,3 tacos + 3 margaritas,$30,On Tuesdays,2026-12-08,false,42.3467900000007,-71.0694200017279,https://www.instagram.com/p/DgaTs_9GoGb/
+Reunion BBQ,BUNDLE,3 tacos + 3 margaritas,$30 combo,Available all day on Taco Tuesday,2026-12-16,false,42.3467900000007,-71.0694200017279,https://www.instagram.com/p/DgaTs_9GoGb/
+Reunion BBQ,DOLLAR_OFF,tacos,$4,All day on Tuesdays,2026-12-08,false,42.3467900000007,-71.0694200017279,https://www.instagram.com/p/DgaTs_9GoGb/
+Reunion BBQ,DOLLAR_OFF,tacos,$4 tacos,Available all day on Taco Tuesday,2026-12-16,false,42.3467900000007,-71.0694200017279,https://www.instagram.com/p/DgaTs_9GoGb/
+Rock Bottom Brewery,DOLLAR_OFF,house brews,$3,Sunday Funday,2026-12-13,false,42.3513772587647,-71.0654815525806,https://www.instagram.com/p/DgVMGkxGfdX/
+Row 34,FREE_ITEM,$20 bonus voucher,$20,"For every $100 in gift cards purchased. Bonus voucher valid Jan 1 - Apr 30, 2027.",2026-12-31,false,42.3484938582024,-71.0958084019172,https://www.instagram.com/reel/DgU_uq5pxG-/
+Row 34,HAPPY_HOUR,burger or fish & chips,$15,"Bar & lounge only, walk-ins always welcome. Available at Kenmore Square, Cambridge, Burlington and Portsmouth.",2026-12-08,false,42.3484938582024,-71.0958084019172,https://www.instagram.com/reel/DgPTt7hBdQV/
+Row 34,HAPPY_HOUR,oysters,$1,"Bar & lounge only, walk-ins always welcome. Available at Kenmore Square, Cambridge, Burlington and Portsmouth.",2026-12-08,false,42.3484938582024,-71.0958084019172,https://www.instagram.com/reel/DgPTt7hBdQV/
+Row 34,HAPPY_HOUR,swell oysters,$1,"max 12, Kenmore Square, Cambridge, Burlington and Portsmouth; check times at row34.com/happenings",2026-12-11,false,42.3484938582024,-71.0958084019172,https://www.instagram.com/reel/DgPTt7hBdQV/
+SAL'S PIZZA,DOLLAR_OFF,xxl cheese pizza,$9.99,Cheese only. Toppings extra. Limit one per order. Available on Mondays at select locations.,2026-12-08,false,42.347328000348,-71.098676000845,https://www.instagram.com/p/DgGH32KNrPS/
+SAL'S PIZZA,FREE_ITEM,slice,1 free slice,for students rewarded with certificates,2026-12-08,false,42.347328000348,-71.098676000845,https://www.instagram.com/p/DgJA3JAlRXR/
+Santouka,FREE_ITEM,ramen,1 free ramen,"Try 3 different ramen varieties to complete a BINGO line, redeemable on your next visit",2027-01-31,false,42.3484599998678,-71.0853400011158,https://www.instagram.com/p/DfsHk5FEd_X/
+Santouka,PERCENT_OFF,e-gift card,10%,A minimum purchase of $100 is required,2026-12-11,false,42.3484599998678,-71.0853400011158,https://www.instagram.com/p/DgQKth9kZLu/
+Santouka,PERCENT_OFF,gift card,10%,Valid when buying a Santouka Gift Card valued at $100-$500,2027-01-11,false,42.3484599998678,-71.0853400011158,https://www.instagram.com/p/DgQKth9kZLu/
+Shah's Halal Food,BUNDLE,gyros combo / chicken & lamb combo / falafel combo,7.99,Served with any sauce plus one free drink (Choice of Bottled Water or Canned Soda),2026-12-08,false,42.3466859995347,-71.0889150006929,https://www.instagram.com/reel/DgSv1E7F8fU/
+Shah's Halal Food,BUNDLE,sandwich combo,2 for $10,Mix and match favorites,2026-12-12,false,42.3466859995347,-71.0889150006929,https://www.instagram.com/reel/DgSv1E7F8fU/
+Shy Bird - Fenway,DOLLAR_OFF,bonus voucher,$10,for every $50 you spend on gift cards,2026-12-23,false,42.3448623969106,-71.1016047414776,https://www.instagram.com/p/DgQHpLvBXjL/
+Star Markets #2576,BUNDLE,thanksgiving meal for 10,under $37,Serves 10 people,2026-12-06,false,42.3436189466222,-71.1001400516732,https://www.instagram.com/reel/Df-az-EAEJm/
+Star Markets #2576,DOLLAR_OFF,driscoll's raspberries,2.99,Limit 4,2026-12-11,false,42.3436189466222,-71.1001400516732,https://www.instagram.com/p/DgQGQcollEi/
+Star Markets #2576,DOLLAR_OFF,usda choice beef eye of round roast,5.99 lb.,Limit 2,2026-12-11,false,42.3436189466222,-71.1001400516732,https://www.instagram.com/p/DgQGQcollEi/
+Star Markets #2576,DOLLAR_OFF,waterfront bistro cooked shrimp,6.99 lb.,Limit 2,2026-12-11,false,42.3436189466222,-71.1001400516732,https://www.instagram.com/p/DgQGQcollEi/
+STK Steakhouse,BUNDLE,all you can brunch,$29,At participating locations only,2026-12-08,false,42.3508399998543,-71.0731100008156,https://www.instagram.com/p/DgX4VFBjECA/
+STK Steakhouse,BUNDLE,three courses,$45,"Monday–Friday, 45 minutes guaranteed",2026-12-15,false,42.3508399998543,-71.0731100008156,https://www.instagram.com/p/DgX4VFBjECA/
+STK Steakhouse,BUNDLE,"unlimited plates, bottomless coffee and oj",$29,Saturdays & Sundays until 2:30PM,2026-12-08,false,42.3508399998543,-71.0731100008156,https://www.instagram.com/p/DgX4VFBjECA/
+Taco Bell,OTHER,quesarito,null,"returns 11/19, get it before it gets away",2026-12-03,false,42.3469119999293,-71.0881960014959,https://www.instagram.com/reel/Df7kJmNzR0K/
+Ten One Tea House,DOLLAR_OFF,gift card ($100),$20.01 off (Pay $79.99),null,2026-12-04,true,42.3443782247842,-71.0992345893193,https://www.instagram.com/p/DgGZKw1tfo4/
+Ten One Tea House,DOLLAR_OFF,gift card ($25),$3.01 off (Pay $21.99),null,2026-12-04,true,42.3443782247842,-71.0992345893193,https://www.instagram.com/p/DgGZKw1tfo4/
+Ten One Tea House,DOLLAR_OFF,gift card ($50),$8.01 off (Pay $41.99),null,2026-12-04,true,42.3443782247842,-71.0992345893193,https://www.instagram.com/p/DgGZKw1tfo4/
+Ten One Tea House,FREE_ITEM,drink,1 free drink,5 lucky voters will win,2026-12-05,true,42.3443782247842,-71.0992345893193,https://www.instagram.com/p/DgTJfTCtVXg/
+Ten One Tea House,DOLLAR_OFF,gift card ($100),$20.01 off (Pay $79.99),null,2026-12-04,true,42.3493800003687,-71.0840140013416,https://www.instagram.com/p/DgGZKw1tfo4/
+Ten One Tea House,DOLLAR_OFF,gift card ($25),$3.01 off (Pay $21.99),null,2026-12-04,true,42.3493800003687,-71.0840140013416,https://www.instagram.com/p/DgGZKw1tfo4/
+Ten One Tea House,DOLLAR_OFF,gift card ($50),$8.01 off (Pay $41.99),null,2026-12-04,true,42.3493800003687,-71.0840140013416,https://www.instagram.com/p/DgGZKw1tfo4/
+Ten One Tea House,FREE_ITEM,drink,1 free drink,5 lucky voters will win,2026-12-05,true,42.3493800003687,-71.0840140013416,https://www.instagram.com/p/DgTJfTCtVXg/
+Terra Restaurant,FREE_ITEM,shipping,Free shipping,over $135,2026-12-08,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,FREE_ITEM,shipping,Free shipping,over $135,2026-12-09,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,OTHER,shipping,Free shipping over $135,Orders over $135,2026-12-08,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,OTHER,shipping,Free shipping over $135,Orders over $135,2026-12-09,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,PERCENT_OFF,gluten free farfalle pasta,20%,null,2026-12-11,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,PERCENT_OFF,gluten-free casarecce pasta,20%,null,2026-12-11,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,PERCENT_OFF,gluten-free chocolate panettone,20%,null,2026-12-11,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,PERCENT_OFF,special diets gifts and products,20%,null,2026-12-13,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,PERCENT_OFF,null,20%,null,2026-12-11,false,42.347296804825,-71.0814574594804,null
+Terra Restaurant,PERCENT_OFF,null,20%,null,2026-12-15,false,42.347296804825,-71.0814574594804,null
+The Banks Seafood & Steak,HAPPY_HOUR,caviar,null,null,2026-12-15,false,42.3488533041946,-71.0739992791869,null
+The Berkeley,HAPPY_HOUR,martini,null,Available during martini night 4-8pm,2026-12-04,false,42.3491568677689,-71.0723997646155,https://www.instagram.com/p/DgLaSWxDXEt/
+THE CHARLES PLAYHOUSE,DOLLAR_OFF,tickets,$30,"Available for students, seniors (62+), military, and veterans. Limit 2 tickets per valid ID. Day of only, 1.5 hours prior to curtain. Subject to availability.",2027-01-03,false,42.3499529226788,-71.0661683275788,https://www.instagram.com/p/DgLBad-l7NF/
+The Cheesecake Factory,FREE_ITEM,bonus ecard,$15,buy a $50 gift card online,2026-12-31,false,42.3468599996309,-71.0808900008828,https://www.instagram.com/p/Dfsp9ail6R6/
+The Friendly Toast,DOLLAR_OFF,bonus toast cash back,5,when you spend $50,2026-12-04,false,42.3485242981354,-71.0732515100183,https://www.instagram.com/p/Df7TLloI4ST/
+The Friendly Toast,FREE_ITEM,bonus toast cash back,$25,Spend $100 on gift cards,2026-12-11,false,42.3485242981354,-71.0732515100183,https://www.instagram.com/reel/DgQJzjfnFgq/
+The Greek Gyro,DOLLAR_OFF,gyros,9.99,"Limited time special, Las Vegas location",2026-12-04,false,42.3430771118851,-71.0991101066066,https://www.instagram.com/reel/DgV9FtVh5nB/
+The Greek Gyro,DOLLAR_OFF,gyros,9.99,null,2026-12-15,false,42.3430771118851,-71.0991101066066,https://www.instagram.com/reel/DgV9FtVh5nB/
+The Lansdowne,FREE_ITEM,bonus card,$25,with every $100 in gift cards,2026-12-24,false,42.3473417191109,-71.0950811515042,https://www.instagram.com/p/DgQKyGGCY38/
+The Lansdowne,FREE_ITEM,room fee and entertainment,100%,"Book a January or February buyout by December 31, 2026",2026-12-31,false,42.3473417191109,-71.0950811515042,https://www.instagram.com/p/DgQKyGGCY38/
+The Newbury Street Bar,BUNDLE,stay,Stay two consecutive nights and enjoy a third on us,"Valid for stay dates through December 31, 2027",2027-12-31,false,42.3528299995459,-71.071600001604,https://www.instagram.com/p/Df2T5IyDTcw/
+TRIDENT BOOKSELLERS AND CAFE,FREE_ITEM,bookshop.org gift card,100,Giveaway entry required,2026-12-06,false,42.3482300000587,-71.0866000010256,https://www.instagram.com/p/DgVU1xsFuxk/
+TRIDENT BOOKSELLERS AND CAFE,OTHER,donation round up,null,Round up your bookstore or cafe purchase to the nearest dollar,2026-12-16,false,42.3482300000587,-71.0866000010256,https://www.instagram.com/p/DgaZDI8kSkw/
+TRIDENT BOOKSELLERS AND CAFE,OTHER,wonderfund book drive,null,Purchase your favorite children's or YA book to donate,2026-12-14,false,42.3482300000587,-71.0866000010256,https://www.instagram.com/p/DgaZDI8kSkw/
+Trillium Fenway,FREE_ITEM,face painting,FREE,Available during the Trillium Holiday Kickoff event on December 4th at Canton taproom & restaurant.,2026-12-04,false,42.3448623969106,-71.1016047414776,https://www.instagram.com/p/DfsSfZuF-WZ/
+Trillium Fenway,FREE_ITEM,tickets,FREE,Free tickets for the Trillium Holiday Kickoff tree and menorah lighting ceremony at Canton taproom & restaurant. Reserve via link in bio.,2026-12-04,false,42.3448623969106,-71.1016047414776,https://www.instagram.com/p/DfsSfZuF-WZ/
+Tropical Smoothie & Cafe,DOLLAR_OFF,acai bowls,$6,Tropic Rewards members only,2026-12-13,false,42.3467400001722,-71.0888700007514,https://www.instagram.com/reel/Dgad9wcI7rQ/
+Tropical Smoothie & Cafe,FIRST_ORDER,smoothie,FREE,"Download app, join Tropic Rewards, and make 1st purchase",2026-12-15,false,42.3467400001722,-71.0888700007514,null
+Van Leeuwen Ice Cream,FREE_ITEM,$10 bonus gift card,$10,In scoop shops only. Get a free $10 bonus gift card when you buy $50 in gift cards.,2026-12-31,true,42.3472800327278,-71.088464818753,https://www.instagram.com/p/DgK6PsNJVP5/
+Van Leeuwen Ice Cream,OTHER,rewards points,2 points for every $1,VL Rewards members only. Every Monday in December.,2026-12-31,true,42.3472800327278,-71.088464818753,https://www.instagram.com/p/DgF36iPPS6g/
+Van Leeuwen Ice Cream,FREE_ITEM,$10 bonus gift card,$10,In scoop shops only. Get a free $10 bonus gift card when you buy $50 in gift cards.,2026-12-31,true,42.3446538432116,-71.0994848563604,https://www.instagram.com/p/DgK6PsNJVP5/
+Van Leeuwen Ice Cream,OTHER,rewards points,2 points for every $1,VL Rewards members only. Every Monday in December.,2026-12-31,true,42.3446538432116,-71.0994848563604,https://www.instagram.com/p/DgF36iPPS6g/
+Venchi,BOGO,classic advent calendars,Buy 2 get 1 free,Buy 2 Classic Advent Calendars,2026-12-02,false,42.3514330003454,-71.0765570014874,null
+Venchi,BOGO,classic advent calendars,"Buy 2, Get 1 Free",Buy 2 Classic Advent Calendars,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,BOGO,classic advent calendars,"Buy 2, Get 1 Free",Buy 2 classic advent calendars,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,BUNDLE,holiday bundles,null,null,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,BUNDLE,holiday bundles,UP TO 40% OFF,Select favorites,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,BUNDLE,holiday bundles,up to 50% off,select favorites,2026-12-12,false,42.3514330003454,-71.0765570014874,null
+Venchi,BUNDLE,holiday bundles,null,null,2026-12-15,false,42.3514330003454,-71.0765570014874,null
+Venchi,BUNDLE,holiday bundles,null,null,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,DOLLAR_OFF,ground shipping,Free,On Orders $90+,2026-12-11,false,42.3514330003454,-71.0765570014874,null
+Venchi,DOLLAR_OFF,ground shipping,Free,Orders $90+,2026-12-12,false,42.3514330003454,-71.0765570014874,null
+Venchi,DOLLAR_OFF,ground shipping,Free,Orders $90+,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,DOLLAR_OFF,orders,Free Shipping,Orders $90+,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,first order,10% OFF,Register to get news and great promotions,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,null,10% OFF,Register to get news and great promotions,2026-12-02,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,null,10% OFF,Register to get news and great promotions,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,null,10% OFF,Register to get news and great promotions,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,null,10% OFF,Register to get news and great promotions,2026-12-12,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,null,10% OFF,Register to get news and great promotions,2026-12-15,false,42.3514330003454,-71.0765570014874,null
+Venchi,FIRST_ORDER,null,10%,Subscribe to the Newsletter and get 10% off online; valid online only at venchi.com for 4 weeks from the newsletter subscription date; one-time use,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,FREE_ITEM,"""latte nero"" bar",Free,Valid online at Venchi.com and in stores with the purchase of every 3 chocolate bars of 70-110g,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,FREE_ITEM,ground shipping,Free,On orders $90+,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,FREE_ITEM,ground shipping,Free,On Orders $90+,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,FREE_ITEM,ground shipping,Free,Orders $90+,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,FREE_ITEM,ornament,Free,"Promotion valid online only at Venchi.com with orders $70+, while stocks last",2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Venchi,OTHER,ground shipping,Free,On orders $90+,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,OTHER,ground shipping,Free,On Orders $90+,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,chocolates and gift ideas,up to 40% off,Select chocolates and gift ideas,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,entire order,10% OFF,null,2026-12-11,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,first order,10% OFF,Register to get news and great promotions,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,orders,FREE GROUND SHIPPING,On orders $90+,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,select chocolates and gift ideas,up to 40% off,null,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,select chocolates and gift ideas,up to 50% off,null,2026-12-12,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,select favorites,up to 40% off,Black Friday,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,select favorites,UP TO 40% OFF,Select favorites only,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,select favorites,UP TO 40% OFF,Holiday Bundles,2026-12-11,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,null,10% OFF,null,2026-12-02,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,null,10% OFF,null,2026-12-06,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,null,10% OFF,null,2026-12-08,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,null,10% OFF,null,2026-12-12,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,null,10% OFF,null,2026-12-15,false,42.3514330003454,-71.0765570014874,null
+Venchi,PERCENT_OFF,null,10%,First order / Registration,2026-12-16,false,42.3514330003454,-71.0765570014874,null
+Viva Karaoke,FREE_ITEM,1 free hour of karaoke,1 hour of karaoke,Purchase a $100 VIVA Karaoke gift card,2026-12-10,false,42.3519899998077,-71.0643900011212,https://www.instagram.com/reel/DgNlDq9KGaX/
+Wahlburgers,DOLLAR_OFF,null,$15 off,"Orders of $100 or more. Food only; excludes gift cards. Not valid on third-party platforms. Limit one code per order. Cannot be combined with other offers. Valid at wahlburgerscatering.olo.com, wahlburgers.com, or the Wahlburgers app.",2026-12-31,false,42.3449460001844,-71.1005700012279,https://www.instagram.com/reel/DgGrjvcF1vo/
+Wendy's,BOGO,jbc biggie bag,"Buy one, get one free","Order through DoorDash, valid for one day only",2026-12-04,false,42.346437020007,-71.0875997499494,https://www.instagram.com/p/Df7d0fBFHbD/
+Wendy's,FREE_ITEM,jr. frosty,Free with any qualifying purchase,Requires a Frosty Key Tag (available for purchase for $3),2027-12-31,false,42.346437020007,-71.0875997499494,https://www.instagram.com/p/DfXWdppFMWc/
+Wings Over Boston,BUNDLE,feast packs,under $9 per person,for family gatherings or group orders,2026-12-16,false,42.3409399995935,-71.0881100013054,https://www.instagram.com/reel/DganXozh0T6/
+Wings Over Boston,BUNDLE,feasts,under $9 per person,to feed a group,2026-12-16,false,42.3409399995935,-71.0881100013054,https://www.instagram.com/reel/DganXozh0T6/
+Wings Over Boston,BUNDLE,meal,$10,Build a meal from specified items,2026-12-04,false,42.3409399995935,-71.0881100013054,https://www.instagram.com/reel/DganXozh0T6/
+Wings Over Boston,BUNDLE,"meal (combination of items from $4, $3, $2, and $1 tiers)",$10,Choose items totaling $10,2026-12-04,false,42.3409399995935,-71.0881100013054,https://www.instagram.com/reel/DganXozh0T6/
+Wings Over Boston,OTHER,wings,null,Valid on Wednesdays,2026-12-09,false,42.3409399995935,-71.0881100013054,https://www.instagram.com/reel/DgLHpy0RjEN/
+Wings Over Boston,PERCENT_OFF,null,30%,null,2026-12-04,false,42.3409399995935,-71.0881100013054,https://www.instagram.com/reel/Df990lkRgOu/

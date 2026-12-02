@@ -1,0 +1,119 @@
+restaurant_id,restaurant_name,lat,lon,deal_count,main_deal_type,deal_types,free_items,happy_hours,percent_off,bogo,example_deal,is_chain_deal,post_link
+339,Lucky Strike Fenway,42.3474111749566,-71.0944226622201,102,PERCENT_OFF,"BOGO, BUNDLE, DOLLAR_OFF, FREE_ITEM, HAPPY_HOUR, OTHER, PERCENT_OFF",17,3,32,2,holiday events 10% off,false,https://www.instagram.com/p/DgP2CskIJnX/
+609,Venchi,42.3514330003454,-71.0765570014874,41,PERCENT_OFF,"BOGO, BUNDLE, DOLLAR_OFF, FIRST_ORDER, FREE_ITEM, OTHER, PERCENT_OFF",5,0,15,3,"""latte nero"" bar Free",false,null
+158,Club Cafe,42.3485589810978,-71.0722907816925,39,PERCENT_OFF,"FREE_ITEM, OTHER, PERCENT_OFF",10,0,26,0,dining 20%,false,https://www.instagram.com/p/DgYJG-jpZtY/
+310,La Maison du Chocolat,42.3487435752893,-71.0815104632107,21,FREE_ITEM,"FIRST_ORDER, FREE_ITEM, OTHER",11,0,0,0,free shipping Free Shipping,false,null
+333,Lobstah On A Roll,42.3493100008142,-71.0827400017232,20,FREE_ITEM,"BUNDLE, DOLLAR_OFF, FREE_ITEM, OTHER, PERCENT_OFF",10,0,1,0,clam chowdah $9,false,https://www.instagram.com/p/DgZBgciFMZC/
+551,Terra Restaurant,42.347296804825,-71.0814574594804,10,PERCENT_OFF,"FREE_ITEM, OTHER, PERCENT_OFF",2,0,6,0,20%,false,null
+212,Eataly 1St. Floor,42.347296804825,-71.0814574594804,6,FIRST_ORDER,"FIRST_ORDER, FREE_ITEM, OTHER, PERCENT_OFF",2,0,1,0,bonus certificate worth 20% of gift card value 20%,false,https://www.instagram.com/reel/DgYrTxkB4rb/
+74,Bootleg Special,42.3471867600745,-71.0684467751246,6,DOLLAR_OFF,"DOLLAR_OFF, FREE_ITEM, HAPPY_HOUR",2,1,0,0,oysters $1,false,https://www.instagram.com/reel/DgP7Fu6sZ7l/
+425,Pavement Coffeehouse,42.3416326283755,-71.0869800510977,6,FIRST_ORDER,"BOGO, DOLLAR_OFF, FIRST_ORDER",0,0,0,2,webstore order 15% off,false,https://www.instagram.com/p/DgQs-N9F1a9/
+422,Pavement Coffee House,42.3488600006278,-71.0844000009627,6,FIRST_ORDER,"BOGO, DOLLAR_OFF, FIRST_ORDER",0,0,0,2,webstore order 15% off,false,https://www.instagram.com/p/DgQs-N9F1a9/
+629,Wings Over Boston,42.3409399995935,-71.0881100013054,6,BUNDLE,"BUNDLE, OTHER, PERCENT_OFF",0,0,1,0,feast packs under $9 per person,false,https://www.instagram.com/reel/DganXozh0T6/
+210,Earl's Kitchen and Bar,42.347296804825,-71.0814574594804,5,FREE_ITEM,"BUNDLE, FREE_ITEM, HAPPY_HOUR, OTHER",2,1,0,0,holiday bonus card 20 dollar bonus card for every 100 dollars spent,false,https://www.instagram.com/reel/DgaXAqfxZfo/
+427,Penguin Pizza,42.3340964535381,-71.1054809636784,5,BUNDLE,BUNDLE,0,0,0,0,big mac taco (2) $5,false,https://www.instagram.com/p/DgavDhtNb5Z/
+80,Boston Symphony Orchestra,42.3428353847371,-71.0856886491896,5,PERCENT_OFF,PERCENT_OFF,0,0,5,0,tickets to select bso performances 30%,false,https://www.instagram.com/p/DgYJjMOFMwF/
+341,Luke's Lobster,42.3485408620538,-71.0792430147548,5,PERCENT_OFF,"FREE_ITEM, PERCENT_OFF",1,0,4,0,gift card 50,false,https://www.instagram.com/p/DgPvNAEm7GJ/
+453,Reunion BBQ,42.3467900000007,-71.0694200017279,4,BUNDLE,"BUNDLE, DOLLAR_OFF",0,0,0,0,3 tacos + 3 margaritas $30 combo,false,https://www.instagram.com/p/DgaTs_9GoGb/
+16,Amelia's Cluck & Smash,42.3411960126799,-71.0876597993394,4,HAPPY_HOUR,HAPPY_HOUR,0,4,0,0,c & s cheeseburger sliders $7.95,false,https://www.instagram.com/reel/DgFw-FlT8R_/
+394,NAYA,42.3444624385676,-71.1010982758041,4,FIRST_ORDER,"FIRST_ORDER, FREE_ITEM",2,0,0,0,mezze tray,true,https://www.instagram.com/p/DgaYYcdm98S/
+21,Anna's Taqueria,42.3389666119762,-71.1077203061123,4,FREE_ITEM,"BUNDLE, FREE_ITEM",3,0,0,0,3 tacos $12,true,https://www.instagram.com/p/Dga4LjZlVsn/
+22,Anna's Taqueria,42.347296804825,-71.0814574594804,4,FREE_ITEM,"BUNDLE, FREE_ITEM",3,0,0,0,3 tacos $12,true,https://www.instagram.com/p/Dga4LjZlVsn/
+550,Ten One Tea House,42.3493800003687,-71.0840140013416,4,DOLLAR_OFF,"DOLLAR_OFF, FREE_ITEM",1,0,0,0,drink 1 free drink,true,https://www.instagram.com/p/DgTJfTCtVXg/
+240,FLOUR BAKERY & CAFE,42.3483900000465,-71.0738400013422,4,FREE_ITEM,"DOLLAR_OFF, FREE_ITEM, PERCENT_OFF",2,0,1,0,next month's club membership fee 25%,false,https://www.instagram.com/p/DgNMFxwl7z5/
+549,Ten One Tea House,42.3443782247842,-71.0992345893193,4,DOLLAR_OFF,"DOLLAR_OFF, FREE_ITEM",1,0,0,0,drink 1 free drink,true,https://www.instagram.com/p/DgTJfTCtVXg/
+505,Star Markets #2576,42.3436189466222,-71.1001400516732,4,DOLLAR_OFF,"BUNDLE, DOLLAR_OFF",0,0,0,0,driscoll's raspberries 2.99,false,https://www.instagram.com/p/DgQGQcollEi/
+249,GAME ON FENWAY PARK,42.347024033404,-71.0983903027518,4,OTHER,"DOLLAR_OFF, OTHER",0,0,0,0,wings 50¢,false,https://www.instagram.com/p/Dgam--XHRBd/
+464,Row 34,42.3484938582024,-71.0958084019172,4,HAPPY_HOUR,"FREE_ITEM, HAPPY_HOUR",1,3,0,0,$20 bonus voucher $20,false,https://www.instagram.com/reel/DgU_uq5pxG-/
+216,El Jefe's Taqueria,42.3522257658082,-71.0649096939438,3,FREE_ITEM,FREE_ITEM,3,0,0,0,churro bites,true,https://www.instagram.com/p/DgSvbJ_FOuu/
+214,El Jefe's Taqueria of Kenmore Sq.,42.349177847537,-71.0965751552138,3,FREE_ITEM,FREE_ITEM,3,0,0,0,churro bites,true,https://www.instagram.com/p/DgSvbJ_FOuu/
+182,DAVIO'S,42.3506821190006,-71.0703585128349,3,FREE_ITEM,"FREE_ITEM, PERCENT_OFF",2,0,1,0,$50 promotional gift card $50,false,https://www.instagram.com/p/DgZ8RvZjL32/
+595,TRIDENT BOOKSELLERS AND CAFE,42.3482300000587,-71.0866000010256,3,OTHER,"FREE_ITEM, OTHER",1,0,0,0,donation round up,false,https://www.instagram.com/p/DgaZDI8kSkw/
+519,STK Steakhouse,42.3508399998543,-71.0731100008156,3,BUNDLE,BUNDLE,0,0,0,0,three courses $45,false,https://www.instagram.com/p/DgX4VFBjECA/
+479,Santouka,42.3484599998678,-71.0853400011158,3,PERCENT_OFF,"FREE_ITEM, PERCENT_OFF",1,0,2,0,ramen 1 free ramen,false,https://www.instagram.com/p/DgQKth9kZLu/
+75,Boston Burger,42.346842000231,-71.0885060011098,3,HAPPY_HOUR,"DOLLAR_OFF, HAPPY_HOUR",0,2,0,0,"smashburgers, chicken sandwiches, tenders, and late-night favorites $4",false,https://www.instagram.com/reel/DgQDzz8ifIH/
+217,El Jefe's Taqueria,42.3519100000067,-71.1188900018051,3,FREE_ITEM,FREE_ITEM,3,0,0,0,churro bites,true,https://www.instagram.com/p/DgSvbJ_FOuu/
+215,El Jefe's Taqueria of Northeastern,42.3421787881163,-71.0862403940666,3,FREE_ITEM,FREE_ITEM,3,0,0,0,churro bites,true,https://www.instagram.com/p/DgSvbJ_FOuu/
+337,Love Art Sushi,42.3466500001469,-71.0877200012384,2,FREE_ITEM,"FREE_ITEM, PERCENT_OFF",1,0,1,0,gift card,false,https://www.instagram.com/p/DgL5d3jlCHI/
+15,All'Antico Vinaio,42.3506540007236,-71.076368000283,2,BUNDLE,"BUNDLE, HAPPY_HOUR",0,1,0,0,"aperitivo combo (spritz, half a schiacciatina, taralli & olives) $20",false,https://www.instagram.com/reel/Dga3m_XSPv8/
+103,Cactus Club Cafe,42.3505300003438,-71.0739000016788,2,FREE_ITEM,FREE_ITEM,2,0,0,0,a full year of dining $2400,false,https://www.instagram.com/reel/Dga-8q9vlTM/
+110,Cafe Sauvage,42.350497000302,-71.0895750009112,2,PERCENT_OFF,PERCENT_OFF,0,0,2,0,egift cards 20%,false,https://www.instagram.com/p/DfXmwRNlon8/
+163,Cold Stone Creamery,42.347296804825,-71.0814574594804,2,FREE_ITEM,FREE_ITEM,2,0,0,0,bonus ecard $15,false,https://www.instagram.com/p/DgQEVtUHGt4/
+180,Dave's Hot Chicken,42.3513781950777,-71.0657294121,2,FREE_ITEM,FREE_ITEM,2,0,0,0,drink,false,https://www.instagram.com/p/DeKqbwDS-tU/
+181,Dave's Hot Chicken,42.3448902357055,-71.096025709652,2,FIRST_ORDER,FIRST_ORDER,0,0,0,0,drink Free Drink,false,https://www.instagram.com/p/DeKqbwDS-tU/
+185,Del's Lemonade (Vending 10),42.346730078074,-71.0986629781914,2,PERCENT_OFF,PERCENT_OFF,0,0,2,0,20%,false,https://www.instagram.com/p/DgYqXVkOALc/
+192,Domino's Pizza,42.3477083306536,-71.1058215055084,2,FREE_ITEM,"FREE_ITEM, PERCENT_OFF",1,0,1,0,"minecraft dungeons ii in-game item (cape, pet, or skin) 1 in-game item",false,https://www.instagram.com/reel/DgXkcfLSnSW/
+345,M.J. O'CONNOR'S,42.3511433421353,-71.0689495769922,2,FREE_ITEM,FREE_ITEM,2,0,0,0,$25 bonus card $25,false,https://www.instagram.com/p/DgLM4iCFXev/
+361,MELTWICH,42.3517762391835,-71.1244910984402,2,OTHER,OTHER,0,0,0,0,canadian hockey getaway and official jerseys 10000,false,https://www.instagram.com/reel/Df7gTHfCPc_/
+395,NAYA,42.3505300003438,-71.0739000016788,2,FREE_ITEM,FREE_ITEM,2,0,0,0,mezze tray,true,https://www.instagram.com/p/DgaYYcdm98S/
+471,SAL'S PIZZA,42.347328000348,-71.098676000845,2,DOLLAR_OFF,"DOLLAR_OFF, FREE_ITEM",1,0,0,0,xxl cheese pizza $9.99,false,https://www.instagram.com/p/DgJA3JAlRXR/
+484,Shah's Halal Food,42.3466859995347,-71.0889150006929,2,BUNDLE,BUNDLE,0,0,0,0,sandwich combo 2 for $10,false,https://www.instagram.com/reel/DgSv1E7F8fU/
+572,The Friendly Toast,42.3485242981354,-71.0732515100183,2,DOLLAR_OFF,"DOLLAR_OFF, FREE_ITEM",1,0,0,0,bonus toast cash back $25,false,https://www.instagram.com/reel/DgQJzjfnFgq/
+573,The Greek Gyro,42.3430771118851,-71.0991101066066,2,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,gyros 9.99,false,https://www.instagram.com/reel/DgV9FtVh5nB/
+581,The Lansdowne,42.3473417191109,-71.0950811515042,2,FREE_ITEM,FREE_ITEM,2,0,0,0,room fee and entertainment 100%,false,https://www.instagram.com/p/DgQKyGGCY38/
+597,Trillium Fenway,42.3448623969106,-71.1016047414776,2,FREE_ITEM,FREE_ITEM,2,0,0,0,face painting FREE,false,https://www.instagram.com/p/DfsSfZuF-WZ/
+598,Tropical Smoothie & Cafe,42.3467400001722,-71.0888700007514,2,DOLLAR_OFF,"DOLLAR_OFF, FIRST_ORDER",0,0,0,0,smoothie FREE,false,https://www.instagram.com/reel/Dgad9wcI7rQ/
+607,Van Leeuwen Ice Cream,42.3472800327278,-71.088464818753,2,FREE_ITEM,"FREE_ITEM, OTHER",1,0,0,0,$10 bonus gift card $10,true,https://www.instagram.com/p/DgK6PsNJVP5/
+608,Van Leeuwen Ice Cream,42.3446538432116,-71.0994848563604,2,FREE_ITEM,"FREE_ITEM, OTHER",1,0,0,0,$10 bonus gift card $10,true,https://www.instagram.com/p/DgK6PsNJVP5/
+625,Wendy's,42.346437020007,-71.0875997499494,2,BOGO,"BOGO, FREE_ITEM",1,0,0,1,jr. frosty Free with any qualifying purchase,false,https://www.instagram.com/p/Df7d0fBFHbD/
+157,Clover,42.347296804825,-71.0814574594804,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,japanese sweet potato sandwich $2,false,https://www.instagram.com/p/DgF2pcOhaf-/
+243,Fomu Ice Cream,42.3449237782366,-71.1006866221154,1,BOGO,BOGO,0,0,0,1,pints,false,https://www.instagram.com/p/DgXPXssR4PV/
+138,Charley's Philly Steaks,42.3381799997062,-71.106480001642,1,PERCENT_OFF,PERCENT_OFF,0,0,1,0,30%,false,https://www.instagram.com/p/DgXt91cmIAC/
+252,George Howell Coffee,42.3478910444,-71.0885104171206,1,FREE_ITEM,FREE_ITEM,1,0,0,0,dairy mug complimentary,false,https://www.instagram.com/p/DgP6FLnhRx7/
+266,Gyroscope/Sprout/Bos Hse of Pizza,42.3412739992721,-71.0873360005728,1,PERCENT_OFF,PERCENT_OFF,0,0,1,0,online orders 10%,false,null
+288,Insomnia Cookies,42.3512154426887,-71.0756444408417,1,FREE_ITEM,FREE_ITEM,1,0,0,0,insomnia cookie moon plushie 1 plushie,true,https://www.instagram.com/p/Df-OvQ-S_fr/
+289,Insomnia Cookies,42.3495399999362,-71.1054000008892,1,FREE_ITEM,FREE_ITEM,1,0,0,0,insomnia cookie moon plushie 1 plushie,true,https://www.instagram.com/p/Df-OvQ-S_fr/
+302,KING'S/THE 88 CLUB,42.347065000482,-71.0856430007989,1,FREE_ITEM,FREE_ITEM,1,0,0,0,tab 100% off,false,https://www.instagram.com/p/Df5mq9nGm3X/
+305,Krasi,42.3486810004316,-71.0841020007143,1,HAPPY_HOUR,HAPPY_HOUR,0,1,0,0,aperitivo,false,https://www.instagram.com/p/Df4yMPdiAEG/
+133,Cava,42.347296804825,-71.0814574594804,1,FREE_ITEM,FREE_ITEM,1,0,0,0,"food, bonus points, and top secret giveaways",true,https://www.instagram.com/reel/DgYnUkYx8o9/
+323,Legal Sea Foods,42.347173622125,-71.0780236304791,1,BUNDLE,BUNDLE,0,0,0,0,"express lunch combo (petit sandwich, cup of clam chowder or lobster bisque, fries, and coleslaw) Under $35",true,https://www.instagram.com/p/DgP75PTorHn/
+324,Legal Sea Foods,42.3518260006049,-71.0699000009303,1,BUNDLE,BUNDLE,0,0,0,0,"express lunch combo (petit sandwich, cup of clam chowder or lobster bisque, fries, and coleslaw) Under $35",true,https://www.instagram.com/p/DgP75PTorHn/
+327,Life Alive Cafe,42.3450929634199,-71.0704110289209,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,bonus card $10,true,https://www.instagram.com/reel/DgQyaIRRgYS/
+328,Life Alive,42.3516100003626,-71.0728400007132,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,bonus card $10,true,https://www.instagram.com/reel/DgQyaIRRgYS/
+132,Cava,42.3499700000605,-71.0788400007776,1,FREE_ITEM,FREE_ITEM,1,0,0,0,"food, bonus points, and top secret giveaways",true,https://www.instagram.com/reel/DgYnUkYx8o9/
+336,Loretta's Last Call/Back Door Donuts,42.3473121930818,-71.0944894595956,1,FREE_ITEM,FREE_ITEM,1,0,0,0,$25 bonus card $25,false,https://www.instagram.com/p/DgQKzdOCYnS/
+4,A + B Burgers,42.3444491884103,-71.1028702837008,1,FREE_ITEM,FREE_ITEM,1,0,0,0,kid's meal free kid's meal,false,null
+131,Cava,42.3437677360696,-71.099574316135,1,FREE_ITEM,FREE_ITEM,1,0,0,0,"food, bonus points, and top secret giveaways",true,https://www.instagram.com/reel/DgYnUkYx8o9/
+122,Capital One Cafe,42.3496472541508,-71.0799210801756,1,PERCENT_OFF,PERCENT_OFF,0,0,1,0,bites by chef stephanie izard 15%,false,https://www.instagram.com/p/DgYBs9IpQLz/
+620,Wahlburgers,42.3449460001844,-71.1005700012279,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,$15 off,false,https://www.instagram.com/p/DgXre8xEqpi/
+355,Matsu Nori Handroll Bar,42.3467900007022,-71.1057300008277,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,promo card $25,false,https://www.instagram.com/p/DgYVwWgoMs0/
+6,ABE & LOUIE'S,42.3492219960572,-71.0815801390581,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus card $100 bonus card,false,https://www.instagram.com/p/DgXlVRAjfhy/
+373,Mighty Squirrel Fenway,42.3471108141097,-71.101179660885,1,OTHER,OTHER,0,0,0,0,new year's eve early bird ticket $25,false,https://www.instagram.com/p/DgPoUcMCf2l/
+376,MISTRAL,42.3482485657918,-71.0726908088468,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,bonus card 100,false,https://www.instagram.com/p/DgYLp8xAXUg/
+121,CAPITAL GRILLE,42.3475300006078,-71.0841100022055,1,HAPPY_HOUR,HAPPY_HOUR,0,1,0,0,cocktails and appetizers,false,https://www.instagram.com/reel/DgYcYgCPtsL/
+583,The Newbury Street Bar,42.3528299995459,-71.071600001604,1,BUNDLE,BUNDLE,0,0,0,0,stay Stay two consecutive nights and enjoy a third on us,false,https://www.instagram.com/p/Df2T5IyDTcw/
+94,Buttermilk & Bourbon,42.3512800000284,-71.0786500008481,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus card $20 bonus card,false,https://www.instagram.com/p/DgQkuYRBfr-/
+77,Boston Living Center,42.3485791546518,-71.0730400126129,1,FREE_ITEM,FREE_ITEM,1,0,0,0,"testing for hiv, syphilis, hepatitis c, chlamydia, and gonorrhea Free",false,https://www.instagram.com/p/DgX-02LjZic/
+68,Blue Bottle Coffee,42.347296804825,-71.0814574594804,1,PERCENT_OFF,PERCENT_OFF,0,0,1,0,almost everything sitewide 15%,true,https://www.instagram.com/reel/DgQOJRePxBn/
+448,Ramsay's Kitchen,42.3487009998337,-71.0816320010979,1,OTHER,OTHER,0,0,0,0,gift card,false,https://www.instagram.com/p/DgQB8ShDxu8/
+67,Blue Bottle Coffee,42.3508399996293,-71.0787900004094,1,PERCENT_OFF,PERCENT_OFF,0,0,1,0,almost everything sitewide 15%,true,https://www.instagram.com/reel/DgQOJRePxBn/
+459,Rock Bottom Brewery,42.3513772587647,-71.0654815525806,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,house brews $3,false,https://www.instagram.com/p/DgVMGkxGfdX/
+61,Blackbird Doughnuts & Sally's Sandwiches,42.3459617317084,-71.0690993680975,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus voucher $10,true,https://www.instagram.com/p/DgQLBI8BEXx/
+28,AVRA Boston,42.3472800327278,-71.088464818753,1,HAPPY_HOUR,HAPPY_HOUR,0,1,0,0,cocktails and bites,false,https://www.instagram.com/p/DgIfrdwmHaQ/
+60,Blackbird Donuts,42.3446538432116,-71.0994848563604,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus voucher $20,true,https://www.instagram.com/p/DgQLBI8BEXx/
+26,ATLANTIC FISH COMPANY,42.349349999749,-71.0812100012471,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus card $20 bonus card,false,https://www.instagram.com/p/DgXlVPsja14/
+490,Shy Bird - Fenway,42.3448623969106,-71.1016047414776,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,bonus voucher $10,false,https://www.instagram.com/p/DgQHpLvBXjL/
+57,Bill's Bar,42.3473300004073,-71.0949900014223,1,FREE_ITEM,FREE_ITEM,1,0,0,0,room fee and entertainment,false,https://www.instagram.com/p/DgIcUawmnzz/
+47,BBQ Chicken,42.3495197000102,-71.0952387639565,1,FREE_ITEM,FREE_ITEM,1,0,0,0,exclusive limited-edition bb.q chicken x felix collab posters 1 poster,true,https://www.instagram.com/p/DgaQFgTm41P/
+537,Taco Bell,42.3469119999293,-71.0881960014959,1,OTHER,OTHER,0,0,0,0,quesarito,false,https://www.instagram.com/reel/Df7kJmNzR0K/
+46,BBQ Chicken,42.3519899998077,-71.0643900011212,1,FREE_ITEM,FREE_ITEM,1,0,0,0,exclusive limited-edition bb.q chicken x felix collab posters 1 poster,true,https://www.instagram.com/p/DgaQFgTm41P/
+35,Back Bay Social Club,42.3487400005114,-71.083445001804,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus card $25,false,https://www.instagram.com/p/DgQKoxSCbrY/
+30,B. U. Einsteins Bagels,42.3501342353047,-71.1045466755221,1,BUNDLE,BUNDLE,0,0,0,0,brunch box for two $10,false,https://www.instagram.com/p/DgYSHmDjevw/
+556,The Banks Seafood & Steak,42.3488533041946,-71.0739992791869,1,HAPPY_HOUR,HAPPY_HOUR,0,1,0,0,caviar,false,null
+561,The Berkeley,42.3491568677689,-71.0723997646155,1,HAPPY_HOUR,HAPPY_HOUR,0,1,0,0,martini,false,https://www.instagram.com/p/DgLaSWxDXEt/
+566,THE CHARLES PLAYHOUSE,42.3499529226788,-71.0661683275788,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,tickets $30,false,https://www.instagram.com/p/DgLBad-l7NF/
+567,The Cheesecake Factory,42.3468599996309,-71.0808900008828,1,FREE_ITEM,FREE_ITEM,1,0,0,0,bonus ecard $15,false,https://www.instagram.com/p/Df7bhKFvjnV/
+613,Viva Karaoke,42.3519899998077,-71.0643900011212,1,FREE_ITEM,FREE_ITEM,1,0,0,0,1 free hour of karaoke 1 hour of karaoke,false,https://www.instagram.com/reel/DgNlDq9KGaX/
+201,Dunkin Donuts @ MBTA Station,42.3472779181476,-71.0754514005549,1,FREE_ITEM,FREE_ITEM,1,0,0,0,classic donut Free,true,https://www.instagram.com/p/DgIZmjehZHp/
+206,Dunkin Donuts,42.3419327571893,-71.0865009282805,1,FREE_ITEM,FREE_ITEM,1,0,0,0,classic donut Free,true,https://www.instagram.com/p/DgIZmjehZHp/
+209,DUNKIN',42.3496499998468,-71.0800100013895,1,FREE_ITEM,FREE_ITEM,1,0,0,0,classic donut Free,true,https://www.instagram.com/p/DgIZmjehZHp/
+184,DD2 Dippin Dots,42.346730078074,-71.0986629781914,1,FREE_ITEM,FREE_ITEM,1,0,0,0,$10 fandango promo code $10,false,https://www.instagram.com/p/DgadtDqCGLw/
+179,Dani's Queer Bar,42.3484600001693,-71.0843200018339,1,OTHER,OTHER,0,0,0,0,bingo No cover,false,https://www.instagram.com/reel/DgYWAeus4l5/
+178,Daily Provisions,null,null,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,gift card $10,false,https://www.instagram.com/reel/DgQJjm1KqBb/
+177,Da Vinci Gelato & Waffle,42.3414000000853,-71.0869500013799,1,HAPPY_HOUR,HAPPY_HOUR,0,1,0,0,savory items 10% off,false,https://www.instagram.com/reel/Df5uY2tMYPM/
+167,Contessa,42.3528299995459,-71.071600001604,1,BUNDLE,BUNDLE,0,0,0,0,le steak fixe four-course dinner $50,false,https://www.instagram.com/p/DgIfwUwFcpf/
+162,Coco Bubble Tea,42.3449099996779,-71.0817900008921,1,DOLLAR_OFF,DOLLAR_OFF,0,0,0,0,h5. hojicha bubble milk tea (medium) $1,false,https://www.instagram.com/p/DgbUvpvpRVf/
+224,EVA,42.3492415562367,-71.084448722561,1,OTHER,OTHER,0,0,0,0,beaujolais nouveau ribeye special,false,https://www.instagram.com/reel/Df-sHl8phnP/
+227,Far Out Ice Cream,42.3448623969106,-71.1016047414776,1,OTHER,OTHER,0,0,0,0,pint of ice cream,false,https://www.instagram.com/reel/DgJF2fRiqy8/
+233,FINAGLE-A-BAGEL,42.3508712265314,-71.0755896276452,1,FREE_ITEM,FREE_ITEM,1,0,0,0,regular size hot or iced coffee Free,false,https://www.instagram.com/p/Df-ZDhxObQS/
+236,Five Guys,42.3422500000342,-71.0861400008474,1,FREE_ITEM,FREE_ITEM,1,0,0,0,digital bonus card $10,false,https://www.instagram.com/p/DgXpHvQFUgZ/
